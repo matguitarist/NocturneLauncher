@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Bold Gothic Crescent Moon (Nocturne) with a crisp 4-point evening star -->
+  <path fill="#ffffff" d="
+    M 572 198
+    A 316 316 0 1 0 806 672
+    A 248 248 0 1 1 572 198
+    Z
+  "/>
+  <!-- Four-point evening star nestled in the crescent's hollow -->
+  <path fill="#ffffff" d="
+    M 664 316
+    Q 674 392 750 402
+    Q 674 412 664 488
+    Q 654 412 578 402
+    Q 654 392 664 316
+    Z
+  "/>
+</svg>

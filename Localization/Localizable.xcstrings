@@ -1,0 +1,4786 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
+          }
+        }
+      }
+    },
+    "%@ Help": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aide %@"
+          }
+        }
+      }
+    },
+    "%@ of %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ sur %@"
+          }
+        }
+      }
+    },
+    "%@ on GitHub": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ sur GitHub"
+          }
+        }
+      }
+    },
+    "%@ px": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ px"
+          }
+        }
+      }
+    },
+    "%@×": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@×"
+          }
+        }
+      }
+    },
+    "%lld of %lld Egg of Time achievements · %lld of %lld points": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld sur %lld succès Egg of Time · %lld sur %lld points"
+          }
+        }
+      }
+    },
+    "%lld of %lld achievements · %lld of %lld points": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld succès sur %2$lld · %3$lld points sur %4$lld"
+          }
+        }
+      }
+    },
+    "%lld of %lld unlocked · %lld of %lld points": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld débloqués sur %2$lld · %3$lld points sur %4$lld"
+          }
+        }
+      }
+    },
+    "%lld pts": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld pts"
+          }
+        }
+      }
+    },
+    "%lld shaders installed": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld shaders installés"
+          }
+        }
+      }
+    },
+    "%lld%%": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld %%"
+          }
+        }
+      }
+    },
+    ".nds, or a .zip or .7z holding one": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ".nds, ou une archive .zip ou .7z en contenant une"
+          }
+        }
+      }
+    },
+    "1 left": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 restant"
+          }
+        }
+      }
+    },
+    "120 fps": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "120 ips"
+          }
+        }
+      }
+    },
+    "144 fps": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "144 ips"
+          }
+        }
+      }
+    },
+    "16:9 (Widescreen)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "16:9 (Écran large)"
+          }
+        }
+      }
+    },
+    "30 fps": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 ips"
+          }
+        }
+      }
+    },
+    "5:3": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5:3"
+          }
+        }
+      }
+    },
+    "60 fps": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "60 ips"
+          }
+        }
+      }
+    },
+    "77%": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "77 %"
+          }
+        }
+      }
+    },
+    "85%": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "85 %"
+          }
+        }
+      }
+    },
+    "90 fps": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "90 ips"
+          }
+        }
+      }
+    },
+    "90%": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "90 %"
+          }
+        }
+      }
+    },
+    "A safety backup of your current saves will be made first.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une copie de sécurité de vos sauvegardes actuelles sera créée avant."
+          }
+        }
+      }
+    },
+    "About": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À propos"
+          }
+        }
+      }
+    },
+    "About %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À propos de %@"
+          }
+        }
+      }
+    },
+    "Accent color": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couleur d’accentuation"
+          }
+        }
+      }
+    },
+    "Achievements unavailable": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Succès indisponibles"
+          }
+        }
+      }
+    },
+    "Active shader": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shader actif"
+          }
+        }
+      }
+    },
+    "Add Another Package (World / Japan)…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter un autre paquet (World / Japon)…"
+          }
+        }
+      }
+    },
+    "Add Task": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter"
+          }
+        }
+      }
+    },
+    "Add…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter…"
+          }
+        }
+      }
+    },
+    "All": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout"
+          }
+        }
+      }
+    },
+    "All Releases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toutes les versions"
+          }
+        }
+      }
+    },
+    "Appearance": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apparence"
+          }
+        }
+      }
+    },
+    "Applies to custom .ttf or .otf font files placed in mods/graphics/fonts.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S’applique aux fichiers de police .ttf ou .otf placés dans mods/graphics/fonts."
+          }
+        }
+      }
+    },
+    "Artwork": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Illustrations"
+          }
+        }
+      }
+    },
+    "Aspect ratio": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Format d’image"
+          }
+        }
+      }
+    },
+    "Audio": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio"
+          }
+        }
+      }
+    },
+    "Auto": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto"
+          }
+        }
+      }
+    },
+    "Automatic": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatique"
+          }
+        }
+      }
+    },
+    "Back Up Now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauvegarder maintenant"
+          }
+        }
+      }
+    },
+    "Back Up Saves": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauvegarder les parties"
+          }
+        }
+      }
+    },
+    "Back to Play": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retour à Jouer"
+          }
+        }
+      }
+    },
+    "Back up CT.sav and CT.state, restore an earlier backup, or import a 64 KiB DS save (.sav, .srm, .dsv).": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauvegardez CT.sav et CT.state, restaurez une sauvegarde précédente ou importez une sauvegarde DS de 64 Kio (.sav, .srm, .dsv)."
+          }
+        }
+      }
+    },
+    "Back up saves automatically before playing": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauvegarder automatiquement les parties avant de jouer"
+          }
+        }
+      }
+    },
+    "Back up this profile's user data folder or restore an earlier backup.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauvegardez le dossier utilisateur de ce profil ou restaurez une sauvegarde précédente."
+          }
+        }
+      }
+    },
+    "Backups": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauvegardes"
+          }
+        }
+      }
+    },
+    "Big": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grande"
+          }
+        }
+      }
+    },
+    "Big font size": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grande taille de police"
+          }
+        }
+      }
+    },
+    "Bindings": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raccourcis"
+          }
+        }
+      }
+    },
+    "Borderless windowed": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fenêtré sans bordure"
+          }
+        }
+      }
+    },
+    "Bottom screen only": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écran inférieur uniquement"
+          }
+        }
+      }
+    },
+    "Box art, logos, fan art and manuals from your emulation front-end's media folder for Nintendo DS, such as ~/Emulation/Media/nds or ES-DE's. They're read where they are, never copied.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jaquettes, logos, illustrations et manuels du dossier média Nintendo DS de votre lanceur d’émulation, comme ~/Emulation/Media/nds ou ES-DE. Ils sont lus sur place et jamais copiés."
+          }
+        }
+      }
+    },
+    "Box art, logos, fan art and manuals from your emulation media folder (~/Emulation/Media/xbox360 or psx). Read in place, never copied.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jaquettes, logos, illustrations et manuels de votre dossier média (~/Emulation/Media/xbox360 ou psx). Lus sur place, jamais copiés."
+          }
+        }
+      }
+    },
+    "Button prompts": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icônes des boutons"
+          }
+        }
+      }
+    },
+    "CRT": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CRT"
+          }
+        }
+      }
+    },
+    "Calculating…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calcul en cours…"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
+          }
+        }
+      }
+    },
+    "Cheats": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Codes"
+          }
+        }
+      }
+    },
+    "Check Egg of Time Now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérifier Egg of Time maintenant"
+          }
+        }
+      }
+    },
+    "Check NocturneRecomp Now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérifier NocturneRecomp maintenant"
+          }
+        }
+      }
+    },
+    "Check Now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher maintenant"
+          }
+        }
+      }
+    },
+    "Check for Egg of Time Updates": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher les mises à jour d’Egg of Time"
+          }
+        }
+      }
+    },
+    "Check for NocturneRecomp Updates": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher les mises à jour de NocturneRecomp"
+          }
+        }
+      }
+    },
+    "Check for Updates…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher des mises à jour…"
+          }
+        }
+      }
+    },
+    "Check for updates automatically": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher les mises à jour automatiquement"
+          }
+        }
+      }
+    },
+    "Checking GitHub…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérification sur GitHub…"
+          }
+        }
+      }
+    },
+    "Checking the archive's SHA-256 digest before unpacking.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérification de l’empreinte SHA-256 de l’archive avant l’extraction."
+          }
+        }
+      }
+    },
+    "Checking the image's SHA-256 digest before mounting.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérification de l’empreinte SHA-256 de l’image avant montage."
+          }
+        }
+      }
+    },
+    "Checking your ROM…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérification de votre ROM…"
+          }
+        }
+      }
+    },
+    "Checking your XBLA package…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérification de votre paquet XBLA…"
+          }
+        }
+      }
+    },
+    "Choose Another…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir une autre…"
+          }
+        }
+      }
+    },
+    "Choose ROM…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir la ROM…"
+          }
+        }
+      }
+    },
+    "Choose XBLA Package…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir le paquet XBLA…"
+          }
+        }
+      }
+    },
+    "Choose a folder outside the current data folder.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez un dossier en dehors du dossier de données actuel."
+          }
+        }
+      }
+    },
+    "Choose your ROM": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir votre ROM"
+          }
+        }
+      }
+    },
+    "Choose your XBLA package": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir votre paquet XBLA"
+          }
+        }
+      }
+    },
+    "Choose…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir…"
+          }
+        }
+      }
+    },
+    "Chrono Launcher Plus": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chrono Launcher Plus"
+          }
+        }
+      }
+    },
+    "Chrono Launcher Plus installs Egg of Time, a native static recompilation of Chrono Trigger (Nintendo DS), using your own ROM.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chrono Launcher Plus installe Egg of Time, une recompilation statique native de Chrono Trigger (Nintendo DS), à partir de votre propre ROM."
+          }
+        }
+      }
+    },
+    "Chrono Launcher Plus ships no game files. Your ROM stays where it is.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chrono Launcher Plus ne fournit aucun fichier du jeu. Votre ROM reste là où elle est."
+          }
+        }
+      }
+    },
+    "Chrono Launcher Plus ships no game files. Your ROM stays where it is. Unofficial: not affiliated with Square Enix, Nintendo, or Egg of Time's authors.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chrono Launcher Plus ne fournit aucun fichier du jeu. Votre ROM reste là où elle est. Non officiel : non affilié à Square Enix, Nintendo ou aux auteurs d’Egg of Time."
+          }
+        }
+      }
+    },
+    "Chrono Trigger (%@) verified": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chrono Trigger (%@) vérifiée"
+          }
+        }
+      }
+    },
+    "Chrono Trigger Achievements": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Succès de Chrono Trigger"
+          }
+        }
+      }
+    },
+    "Chrono Trigger ROM": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ROM de Chrono Trigger"
+          }
+        }
+      }
+    },
+    "Chrono Trigger verified": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chrono Trigger vérifiée"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fermer"
+          }
+        }
+      }
+    },
+    "Color palette": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palette de couleurs"
+          }
+        }
+      }
+    },
+    "Connected": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connectée"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer"
+          }
+        }
+      }
+    },
+    "Controller": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manette"
+          }
+        }
+      }
+    },
+    "Controls": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commandes"
+          }
+        }
+      }
+    },
+    "Copy": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copie"
+          }
+        }
+      }
+    },
+    "Copying NocturneRecomp.app and bundled MoltenVK runtime.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copie de NocturneRecomp.app et du moteur MoltenVK intégré."
+          }
+        }
+      }
+    },
+    "Create a new isolated NocturneRecomp profile": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créer un nouveau profil isolé NocturneRecomp"
+          }
+        }
+      }
+    },
+    "Cutscenes (.mp4)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinématiques (.mp4)"
+          }
+        }
+      }
+    },
+    "Data Folder": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dossier de données"
+          }
+        }
+      }
+    },
+    "Default": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Par défaut"
+          }
+        }
+      }
+    },
+    "Delete %@?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer « %@ » ?"
+          }
+        }
+      }
+    },
+    "Delete Profile and Saves": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer le profil et les sauvegardes"
+          }
+        }
+      }
+    },
+    "Delete, Keep Saves": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer, garder les sauvegardes"
+          }
+        }
+      }
+    },
+    "Delete…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer…"
+          }
+        }
+      }
+    },
+    "Deutsch": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deutsch"
+          }
+        }
+      }
+    },
+    "Disabled": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Désactivé"
+          }
+        }
+      }
+    },
+    "Display": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Affichage"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminé"
+          }
+        }
+      }
+    },
+    "Down": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bas"
+          }
+        }
+      }
+    },
+    "Download RetroArch Shaders": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Télécharger les shaders RetroArch"
+          }
+        }
+      }
+    },
+    "Downloading Egg of Time %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Téléchargement d’Egg of Time %@"
+          }
+        }
+      }
+    },
+    "Downloading NocturneRecomp %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Téléchargement de NocturneRecomp %@"
+          }
+        }
+      }
+    },
+    "Downloading RetroArch shaders…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Téléchargement des shaders RetroArch…"
+          }
+        }
+      }
+    },
+    "Drop your ROM here, or choose it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déposez votre ROM ici, ou choisissez-la."
+          }
+        }
+      }
+    },
+    "Drop your World and/or Japan XBLA LIVE package here, or install NocturneRecomp and pick it from its built-in start screen.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déposez votre paquet XBLA LIVE World et/ou Japon ici, ou installez NocturneRecomp et choisissez-le depuis son écran de démarrage."
+          }
+        }
+      }
+    },
+    "Drop your XBLA LIVE package here, or choose it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déposez votre paquet XBLA LIVE ici, ou choisissez-le."
+          }
+        }
+      }
+    },
+    "Duplicate": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dupliquer"
+          }
+        }
+      }
+    },
+    "EXP multiplier": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Multiplicateur d’EXP"
+          }
+        }
+      }
+    },
+    "Egg of Time": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Egg of Time"
+          }
+        }
+      }
+    },
+    "Egg of Time %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Egg of Time %@"
+          }
+        }
+      }
+    },
+    "Egg of Time %@ installed": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Egg of Time %@ installé"
+          }
+        }
+      }
+    },
+    "Egg of Time %@ is available": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Egg of Time %@ est disponible"
+          }
+        }
+      }
+    },
+    "Egg of Time Achievements — %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Succès Egg of Time — %@"
+          }
+        }
+      }
+    },
+    "Egg of Time Releases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versions d’Egg of Time"
+          }
+        }
+      }
+    },
+    "Egg of Time earns softcore achievements directly in-game while you're signed in.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Egg of Time débloque directement les succès en mode softcore en jeu lorsque vous êtes connecté."
+          }
+        }
+      }
+    },
+    "Egg of Time is by %@.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Egg of Time est développé par %@."
+          }
+        }
+      }
+    },
+    "Egg of Time not installed yet": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Egg of Time pas encore installé"
+          }
+        }
+      }
+    },
+    "Egg of Time on GitHub": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Egg of Time sur GitHub"
+          }
+        }
+      }
+    },
+    "Egg of Time runs libretro GLSL (.glslp) and Slang (.slangp via librashader) shaders on OpenGL 3.3+. On macOS, SDL3’s OpenGL renderer is capped at OpenGL 2.1, so custom shaders are currently skipped by Egg of Time until upstream adds Metal shader support. Use Graphics filter (LCD, Sharp, Smooth) above in the meantime.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Egg of Time exécute les shaders libretro GLSL (.glslp) et Slang (.slangp via librashader) sur OpenGL 3.3+. Sur macOS, le moteur OpenGL de SDL3 est limité à OpenGL 2.1 : Egg of Time ignore donc les shaders personnalisés tant que le support Metal n’est pas ajouté. Utilisez Filtre graphique (LCD, Net, Lissé) ci-dessus en attendant."
+          }
+        }
+      }
+    },
+    "Either World or Japan is enough to play. Adding both unlocks Japan's story movies, Japanese voices, and Dracula X artwork.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La version World ou Japon suffit pour jouer. Ajouter les deux débloque les cinématiques, les voix japonaises et les illustrations Dracula X."
+          }
+        }
+      }
+    },
+    "Emulator Saves Found on This Mac": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauvegardes d’émulateur trouvées sur ce Mac"
+          }
+        }
+      }
+    },
+    "Enable mods": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activer les mods"
+          }
+        }
+      }
+    },
+    "Endings": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fins"
+          }
+        }
+      }
+    },
+    "English": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "English"
+          }
+        }
+      }
+    },
+    "Enhanced": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amélioré"
+          }
+        }
+      }
+    },
+    "EoT Save Editor": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EoT Save Editor"
+          }
+        }
+      }
+    },
+    "Español": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Español"
+          }
+        }
+      }
+    },
+    "Exit Game": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitter le jeu"
+          }
+        }
+      }
+    },
+    "Extracting XBLA Assets…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extraction des ressources XBLA…"
+          }
+        }
+      }
+    },
+    "Extracting your verified XBLA package into your isolated profile.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extraction de votre paquet XBLA vérifié dans votre profil isolé."
+          }
+        }
+      }
+    },
+    "Fast Forward": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avance rapide"
+          }
+        }
+      }
+    },
+    "Fast forward music": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Musique en avance rapide"
+          }
+        }
+      }
+    },
+    "Fast forward sound": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Son en avance rapide"
+          }
+        }
+      }
+    },
+    "Fetching the official release archive from power-pudu/egg-of-time.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Téléchargement de l’archive officielle depuis power-pudu/egg-of-time."
+          }
+        }
+      }
+    },
+    "Fetching the official release image from birabittoh/NocturneRecomp.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Téléchargement de l’image officielle depuis birabittoh/NocturneRecomp."
+          }
+        }
+      }
+    },
+    "Fill screen sides": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remplir les côtés de l’écran"
+          }
+        }
+      }
+    },
+    "Filter intensity": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intensité du filtre"
+          }
+        }
+      }
+    },
+    "Finding the latest macOS Apple silicon release of Egg of Time.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recherche de la dernière version macOS Apple Silicon d’Egg of Time."
+          }
+        }
+      }
+    },
+    "Finding the latest macOS release of NocturneRecomp.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recherche de la dernière version macOS de NocturneRecomp."
+          }
+        }
+      }
+    },
+    "First launch compiles the game from your ROM (a couple of minutes). Later starts take two seconds.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le premier lancement compile le jeu à partir de votre ROM (quelques minutes). Les lancements suivants prennent deux secondes."
+          }
+        }
+      }
+    },
+    "Fit screen": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajuster à l’écran"
+          }
+        }
+      }
+    },
+    "Focus": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concentration"
+          }
+        }
+      }
+    },
+    "Folder": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dossier"
+          }
+        }
+      }
+    },
+    "Font Mods": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mods de police"
+          }
+        }
+      }
+    },
+    "Fonts Folder": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dossier des polices"
+          }
+        }
+      }
+    },
+    "Force English voices (when Japan package is installed)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forcer les voix anglaises (quand le paquet Japon est installé)"
+          }
+        }
+      }
+    },
+    "Found automatically": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trouvé automatiquement"
+          }
+        }
+      }
+    },
+    "Framerate": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fréquence d’images"
+          }
+        }
+      }
+    },
+    "Français": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Français"
+          }
+        }
+      }
+    },
+    "Fullscreen": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plein écran"
+          }
+        }
+      }
+    },
+    "Game": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeu"
+          }
+        }
+      }
+    },
+    "Game & Startup": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeu et démarrage"
+          }
+        }
+      }
+    },
+    "Game Art": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Images des jeux"
+          }
+        }
+      }
+    },
+    "Game Controller": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manette de jeu"
+          }
+        }
+      }
+    },
+    "Game Log": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Journal du jeu"
+          }
+        }
+      }
+    },
+    "Gameplay": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeu"
+          }
+        }
+      }
+    },
+    "Gamma": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gamma"
+          }
+        }
+      }
+    },
+    "General": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Général"
+          }
+        }
+      }
+    },
+    "GitHub": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitHub"
+          }
+        }
+      }
+    },
+    "GitHub returned HTTP %lld while downloading shaders.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitHub a renvoyé le code HTTP %lld lors du téléchargement des shaders."
+          }
+        }
+      }
+    },
+    "GitHub returned HTTP %lld. Try again in a few minutes.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitHub a renvoyé le code HTTP %lld. Réessayez dans quelques minutes."
+          }
+        }
+      }
+    },
+    "GitHub returned an unexpected response.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitHub a renvoyé une réponse inattendue."
+          }
+        }
+      }
+    },
+    "Graphics & Fonts": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Graphismes et polices"
+          }
+        }
+      }
+    },
+    "Graphics filter": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtre graphique"
+          }
+        }
+      }
+    },
+    "Import": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importer"
+          }
+        }
+      }
+    },
+    "Import Save…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importer une sauvegarde…"
+          }
+        }
+      }
+    },
+    "Import this save into %@?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importer cette sauvegarde dans %@ ?"
+          }
+        }
+      }
+    },
+    "Imported %@ as CT.sav.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ importée sous le nom CT.sav."
+          }
+        }
+      }
+    },
+    "In-game language": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langue du jeu"
+          }
+        }
+      }
+    },
+    "Inbox": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réception"
+          }
+        }
+      }
+    },
+    "Infinite HP": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PV infinis"
+          }
+        }
+      }
+    },
+    "Infinite MP": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PM infinis"
+          }
+        }
+      }
+    },
+    "Infinite money": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Argent infini"
+          }
+        }
+      }
+    },
+    "Install Egg of Time": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installer Egg of Time"
+          }
+        }
+      }
+    },
+    "Install Egg of Time first to configure controls.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installez d’abord Egg of Time pour configurer les commandes."
+          }
+        }
+      }
+    },
+    "Install Egg of Time first to configure display settings for your profile.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installez d’abord Egg of Time pour configurer l’affichage de votre profil."
+          }
+        }
+      }
+    },
+    "Install Egg of Time first to configure gameplay settings.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installez d’abord Egg of Time pour configurer les réglages du jeu."
+          }
+        }
+      }
+    },
+    "Install Egg of Time from the Play page to add translation, music, sound, cutscene, shader, or graphics mods.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installez Egg of Time depuis la page Jouer pour ajouter des mods de traduction, musique, sons, cinématiques, shaders ou graphismes."
+          }
+        }
+      }
+    },
+    "Install Egg of Time from the Play page.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installez Egg of Time depuis la page Jouer."
+          }
+        }
+      }
+    },
+    "Install Failed": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échec de l’installation"
+          }
+        }
+      }
+    },
+    "Install NocturneRecomp": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installer NocturneRecomp"
+          }
+        }
+      }
+    },
+    "Install NocturneRecomp First": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installer NocturneRecomp d’abord"
+          }
+        }
+      }
+    },
+    "Install NocturneRecomp first to configure display settings.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installez d’abord NocturneRecomp pour configurer l’affichage."
+          }
+        }
+      }
+    },
+    "Install NocturneRecomp first to configure gameplay settings.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installez d’abord NocturneRecomp pour configurer les réglages du jeu."
+          }
+        }
+      }
+    },
+    "Install NocturneRecomp from the Play page to manage mods.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installez NocturneRecomp depuis la page Jouer pour gérer les mods."
+          }
+        }
+      }
+    },
+    "Install NocturneRecomp from the Play page.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installez NocturneRecomp depuis la page Jouer."
+          }
+        }
+      }
+    },
+    "Install a new isolated Chrono Trigger profile": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installer un nouveau profil isolé de Chrono Trigger"
+          }
+        }
+      }
+    },
+    "Installing Egg of Time %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installation d’Egg of Time %@"
+          }
+        }
+      }
+    },
+    "Installing NocturneRecomp %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installation de NocturneRecomp %@"
+          }
+        }
+      }
+    },
+    "Internal resolution": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Résolution interne"
+          }
+        }
+      }
+    },
+    "It quit with code %d.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il s’est arrêté avec le code %d."
+          }
+        }
+      }
+    },
+    "It stopped before writing anything.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il s’est arrêté avant d’écrire quoi que ce soit."
+          }
+        }
+      }
+    },
+    "Italiano": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Italiano"
+          }
+        }
+      }
+    },
+    "Japan (Dracula X)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Japon (Dracula X)"
+          }
+        }
+      }
+    },
+    "Keep Playing": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer à jouer"
+          }
+        }
+      }
+    },
+    "LCD (DS)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LCD (DS)"
+          }
+        }
+      }
+    },
+    "LCD Grid": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grille LCD"
+          }
+        }
+      }
+    },
+    "Language": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langue"
+          }
+        }
+      }
+    },
+    "Language & Releases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langue et versions"
+          }
+        }
+      }
+    },
+    "Last Played": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dernière partie"
+          }
+        }
+      }
+    },
+    "Last played %@ · %@ in total": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Joué %@ · %@ au total"
+          }
+        }
+      }
+    },
+    "Latest on GitHub": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dernière sur GitHub"
+          }
+        }
+      }
+    },
+    "Launcher Updates": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mises à jour du lanceur"
+          }
+        }
+      }
+    },
+    "Layout": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disposition"
+          }
+        }
+      }
+    },
+    "Left": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gauche"
+          }
+        }
+      }
+    },
+    "License": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licence"
+          }
+        }
+      }
+    },
+    "Load State": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Charger l’état"
+          }
+        }
+      }
+    },
+    "Loading achievements…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chargement des succès…"
+          }
+        }
+      }
+    },
+    "Location": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emplacement"
+          }
+        }
+      }
+    },
+    "Locked": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verrouillé"
+          }
+        }
+      }
+    },
+    "Log": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Journal"
+          }
+        }
+      }
+    },
+    "Log — %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Journal — %@"
+          }
+        }
+      }
+    },
+    "Looks once a day for a new version on GitHub.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cherche une nouvelle version sur GitHub une fois par jour."
+          }
+        }
+      }
+    },
+    "Looks once a day for a new version on GitHub. Last checked %@.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cherche une nouvelle version sur GitHub une fois par jour. Dernière recherche %@."
+          }
+        }
+      }
+    },
+    "Made by": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créé par"
+          }
+        }
+      }
+    },
+    "Manual": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manuel"
+          }
+        }
+      }
+    },
+    "Medium": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moyenne"
+          }
+        }
+      }
+    },
+    "Minimap": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minicarte"
+          }
+        }
+      }
+    },
+    "Minimap background": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fond de la minicarte"
+          }
+        }
+      }
+    },
+    "Minimap size": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taille de la minicarte"
+          }
+        }
+      }
+    },
+    "Mods": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mods"
+          }
+        }
+      }
+    },
+    "Move profiles, saves and logs to another folder, such as an external drive": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déplacer les profils, sauvegardes et journaux vers un autre dossier, comme un disque externe"
+          }
+        }
+      }
+    },
+    "Move…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déplacer…"
+          }
+        }
+      }
+    },
+    "Moving the data folder…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déplacement du dossier de données…"
+          }
+        }
+      }
+    },
+    "Music (.ogg, .opus, .flac, .mp3, .wav, .pcm)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Musique (.ogg, .opus, .flac, .mp3, .wav, .pcm)"
+          }
+        }
+      }
+    },
+    "Music only": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Musique uniquement"
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nom"
+          }
+        }
+      }
+    },
+    "Never": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jamais"
+          }
+        }
+      }
+    },
+    "Never played": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jamais joué"
+          }
+        }
+      }
+    },
+    "New Profile": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveau profil"
+          }
+        }
+      }
+    },
+    "Nintendo": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nintendo"
+          }
+        }
+      }
+    },
+    "No Activity Yet": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune activité"
+          }
+        }
+      }
+    },
+    "No Chrono Trigger DS ROM selected.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune ROM Chrono Trigger DS sélectionnée."
+          }
+        }
+      }
+    },
+    "No Profile Yet": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun profil pour l’instant"
+          }
+        }
+      }
+    },
+    "No Profiles": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun profil"
+          }
+        }
+      }
+    },
+    "No XBLA package extracted yet — choose one here or inside NocturneRecomp's start screen.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun paquet XBLA extrait pour l’instant — choisissez-en un ici ou sur l’écran de démarrage de NocturneRecomp."
+          }
+        }
+      }
+    },
+    "No backups yet.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune sauvegarde pour l’instant."
+          }
+        }
+      }
+    },
+    "No controller connected": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune manette connectée"
+          }
+        }
+      }
+    },
+    "No custom shaders.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun shader personnalisé."
+          }
+        }
+      }
+    },
+    "No cutscene replacements.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune cinématique de remplacement."
+          }
+        }
+      }
+    },
+    "No graphics or font mods.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun mod graphique ou de police."
+          }
+        }
+      }
+    },
+    "No mods installed in this profile yet. Add mod folders or archives here, or manage them from NocturneRecomp's start screen.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun mod installé dans ce profil pour l’instant. Ajoutez des dossiers ou archives ici, ou gérez-les depuis l’écran de démarrage de NocturneRecomp."
+          }
+        }
+      }
+    },
+    "No music replacements.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune musique de remplacement."
+          }
+        }
+      }
+    },
+    "No sound replacements.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun son de remplacement."
+          }
+        }
+      }
+    },
+    "No translation patches. Changing a patch rebuilds the game on next start.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun patch de traduction. Modifier un patch recompile le jeu au prochain lancement."
+          }
+        }
+      }
+    },
+    "Nocturne Launcher": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nocturne Launcher"
+          }
+        }
+      }
+    },
+    "Nocturne Launcher installs NocturneRecomp, a native static recompilation of Castlevania: Symphony of the Night (XBLA), using your own game package.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nocturne Launcher installe NocturneRecomp, une recompilation statique native de Castlevania: Symphony of the Night (XBLA), à partir de votre propre paquet de jeu."
+          }
+        }
+      }
+    },
+    "Nocturne Launcher ships no copyrighted game files.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nocturne Launcher ne fournit aucun fichier protégé du jeu."
+          }
+        }
+      }
+    },
+    "Nocturne Launcher ships no game files. Unofficial: not affiliated with Konami or NocturneRecomp's authors.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nocturne Launcher ne fournit aucun fichier du jeu. Non officiel : non affilié à Konami ou aux auteurs de NocturneRecomp."
+          }
+        }
+      }
+    },
+    "NocturneRecomp": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NocturneRecomp"
+          }
+        }
+      }
+    },
+    "NocturneRecomp %@ installed": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NocturneRecomp %@ installé"
+          }
+        }
+      }
+    },
+    "NocturneRecomp %@ is available": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NocturneRecomp %@ est disponible"
+          }
+        }
+      }
+    },
+    "NocturneRecomp Releases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versions de NocturneRecomp"
+          }
+        }
+      }
+    },
+    "NocturneRecomp is by %@, built on ReXGlue SDK.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NocturneRecomp est développé par %@, basé sur ReXGlue SDK."
+          }
+        }
+      }
+    },
+    "NocturneRecomp not installed yet": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NocturneRecomp pas encore installé"
+          }
+        }
+      }
+    },
+    "NocturneRecomp on GitHub": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NocturneRecomp sur GitHub"
+          }
+        }
+      }
+    },
+    "NocturneRecomp renders through bundled MoltenVK on macOS, so built-in CRT, scanlines, LCD grid, and curvature shaders work natively.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NocturneRecomp utilise MoltenVK intégré sur macOS : les filtres CRT, lignes de balayage, grille LCD et courbure fonctionnent nativement."
+          }
+        }
+      }
+    },
+    "NocturneRecomp.app is missing for this profile. Update or reinstall the profile.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NocturneRecomp.app est manquant pour ce profil. Mettez à jour ou réinstallez le profil."
+          }
+        }
+      }
+    },
+    "None": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun"
+          }
+        }
+      }
+    },
+    "Normal speed": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vitesse normale"
+          }
+        }
+      }
+    },
+    "Not added": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non ajouté"
+          }
+        }
+      }
+    },
+    "Not checked yet": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore vérifié"
+          }
+        }
+      }
+    },
+    "Not enough space: the data needs %@, the disk has %@ free.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas assez d’espace : les données occupent %@, le disque n’a que %@ de libre."
+          }
+        }
+      }
+    },
+    "Not installed yet": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore installé"
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Désactivé"
+          }
+        }
+      }
+    },
+    "Off (Pixel)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Désactivé (Pixel)"
+          }
+        }
+      }
+    },
+    "On the Play page": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sur la page Jouer"
+          }
+        }
+      }
+    },
+    "Open Folder": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir le dossier"
+          }
+        }
+      }
+    },
+    "Open Fonts Folder": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir le dossier des polices"
+          }
+        }
+      }
+    },
+    "Open the game's manual from your media folder": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir le manuel du jeu depuis votre dossier de médias"
+          }
+        }
+      }
+    },
+    "Original (4:3)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original (4:3)"
+          }
+        }
+      }
+    },
+    "Original (DS)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original (DS)"
+          }
+        }
+      }
+    },
+    "Overlay UI scale": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échelle de l’interface"
+          }
+        }
+      }
+    },
+    "Parchment": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parchemin"
+          }
+        }
+      }
+    },
+    "Picture & CRT": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Image et CRT"
+          }
+        }
+      }
+    },
+    "Play": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jouer"
+          }
+        }
+      }
+    },
+    "Play Chrono Trigger on This Mac": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jouer à Chrono Trigger sur ce Mac"
+          }
+        }
+      }
+    },
+    "Play Symphony of the Night on This Mac": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jouer à Symphony of the Night sur ce Mac"
+          }
+        }
+      }
+    },
+    "Play Time": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temps de jeu"
+          }
+        }
+      }
+    },
+    "PlayStation": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PlayStation"
+          }
+        }
+      }
+    },
+    "Playing for %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En jeu depuis %@"
+          }
+        }
+      }
+    },
+    "Playing…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En cours…"
+          }
+        }
+      }
+    },
+    "Press a key…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appuyez sur une touche…"
+          }
+        }
+      }
+    },
+    "Preview of the accent color": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu de la couleur d’accentuation"
+          }
+        }
+      }
+    },
+    "Profile": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profil"
+          }
+        }
+      }
+    },
+    "Profile Mods": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mods du profil"
+          }
+        }
+      }
+    },
+    "Profiles": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profils"
+          }
+        }
+      }
+    },
+    "Profiles with their saves, mods, and logs. Moving copies them, checks the copy, then deletes the old folder.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profils avec leurs sauvegardes, mods et journaux. Le déplacement les copie, vérifie la copie, puis supprime l’ancien dossier."
+          }
+        }
+      }
+    },
+    "Progress since your last save is lost.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La progression depuis votre dernière sauvegarde sera perdue."
+          }
+        }
+      }
+    },
+    "Quit the game to move the data folder.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quittez le jeu pour déplacer le dossier de données."
+          }
+        }
+      }
+    },
+    "ROM": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ROM"
+          }
+        }
+      }
+    },
+    "ReXGlue SDK": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ReXGlue SDK"
+          }
+        }
+      }
+    },
+    "Read what Egg of Time wrote before it stopped": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lire ce qu’Egg of Time a écrit avant de s’arrêter"
+          }
+        }
+      }
+    },
+    "Read what NocturneRecomp wrote before it stopped": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lire ce que NocturneRecomp a écrit avant de s’arrêter"
+          }
+        }
+      }
+    },
+    "Region": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Région"
+          }
+        }
+      }
+    },
+    "Remove": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer"
+          }
+        }
+      }
+    },
+    "Remove RetroArch Shaders": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer les shaders RetroArch"
+          }
+        }
+      }
+    },
+    "Rename": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renommer"
+          }
+        }
+      }
+    },
+    "Rename Profile": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renommer le profil"
+          }
+        }
+      }
+    },
+    "Rename…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renommer…"
+          }
+        }
+      }
+    },
+    "Rendering": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rendu"
+          }
+        }
+      }
+    },
+    "Report a Problem": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signaler un problème"
+          }
+        }
+      }
+    },
+    "Report a Problem…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signaler un problème…"
+          }
+        }
+      }
+    },
+    "Reset to Defaults": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rétablir les valeurs par défaut"
+          }
+        }
+      }
+    },
+    "Restart Now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redémarrer maintenant"
+          }
+        }
+      }
+    },
+    "Restore": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurer"
+          }
+        }
+      }
+    },
+    "Restore this backup?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurer cette sauvegarde ?"
+          }
+        }
+      }
+    },
+    "Restored backup.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauvegarde restaurée."
+          }
+        }
+      }
+    },
+    "Reveal in Finder": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher dans le Finder"
+          }
+        }
+      }
+    },
+    "Right": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Droite"
+          }
+        }
+      }
+    },
+    "SNES light": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SNES léger"
+          }
+        }
+      }
+    },
+    "SNES moderate": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SNES modéré"
+          }
+        }
+      }
+    },
+    "SNES strong": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SNES prononcé"
+          }
+        }
+      }
+    },
+    "SOTN Decomp": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOTN Decomp"
+          }
+        }
+      }
+    },
+    "Save State": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrer l’état"
+          }
+        }
+      }
+    },
+    "Save the log and settings to a zip on your Desktop, without game files": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrer le journal et les réglages dans un zip sur le Bureau, sans fichiers du jeu"
+          }
+        }
+      }
+    },
+    "Save the log and settings to a zip on your Desktop, without your ROM": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrer le journal et les réglages dans un zip sur le Bureau, sans votre ROM"
+          }
+        }
+      }
+    },
+    "Saved backup: %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauvegarde créée : %@"
+          }
+        }
+      }
+    },
+    "Saved in controls.ini for %@. Press Escape while recording to cancel.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistré dans controls.ini pour %@. Appuyez sur Échap pendant l’enregistrement pour annuler."
+          }
+        }
+      }
+    },
+    "Saved in eggoftime.ini for %@.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistré dans eggoftime.ini pour %@."
+          }
+        }
+      }
+    },
+    "Saved in nocturnerecomp.toml for %@. Press F4 in-game for the full overlay including randomizer and gamepad bindings.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistré dans nocturnerecomp.toml pour %@. Appuyez sur F4 en jeu pour le menu complet (randomizer, manette, etc.)."
+          }
+        }
+      }
+    },
+    "Saves": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauvegardes"
+          }
+        }
+      }
+    },
+    "Saves are always backed up automatically before updating Egg of Time.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les sauvegardes sont toujours copiées automatiquement avant de mettre à jour Egg of Time."
+          }
+        }
+      }
+    },
+    "Saves are always backed up automatically before updating NocturneRecomp.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les sauvegardes sont toujours copiées automatiquement avant de mettre à jour NocturneRecomp."
+          }
+        }
+      }
+    },
+    "Saves — %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauvegardes — %@"
+          }
+        }
+      }
+    },
+    "Saves, settings and mods stay.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les sauvegardes, réglages et mods sont conservés."
+          }
+        }
+      }
+    },
+    "Saves, settings, assets and mods stay.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les sauvegardes, réglages, ressources et mods sont conservés."
+          }
+        }
+      }
+    },
+    "Saves…": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sauvegardes…"
+          }
+        }
+      }
+    },
+    "Scanlines": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lignes de balayage"
+          }
+        }
+      }
+    },
+    "Screen curvature": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Courbure de l’écran"
+          }
+        }
+      }
+    },
+    "Screen filter": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtre d’écran"
+          }
+        }
+      }
+    },
+    "Setting up your isolated Chrono Trigger profile.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configuration de votre profil isolé de Chrono Trigger."
+          }
+        }
+      }
+    },
+    "Shader": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shader"
+          }
+        }
+      }
+    },
+    "Shader file %@ didn't match its checksum.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le fichier shader %@ ne correspondait pas à sa somme de contrôle."
+          }
+        }
+      }
+    },
+    "Shaders": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shaders"
+          }
+        }
+      }
+    },
+    "Shadow": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ombre"
+          }
+        }
+      }
+    },
+    "Sharp": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Net"
+          }
+        }
+      }
+    },
+    "Show Chrono Trigger's achievements on RetroAchievements": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher les succès de Chrono Trigger sur RetroAchievements"
+          }
+        }
+      }
+    },
+    "Show Egg of Time's 31 local achievements for this profile": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher les 31 succès locaux d’Egg of Time pour ce profil"
+          }
+        }
+      }
+    },
+    "Show Log": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher le journal"
+          }
+        }
+      }
+    },
+    "Show NocturneRecomp start screen on launch": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher l’écran de démarrage de NocturneRecomp au lancement"
+          }
+        }
+      }
+    },
+    "Show in Finder": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher dans le Finder"
+          }
+        }
+      }
+    },
+    "Show minimap in single-screen mode": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher la minicarte en mode un écran"
+          }
+        }
+      }
+    },
+    "Show my game art": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher les images de mes jeux"
+          }
+        }
+      }
+    },
+    "Show the data folder in Finder": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher le dossier de données dans le Finder"
+          }
+        }
+      }
+    },
+    "Show the log file in Finder": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher le fichier journal dans le Finder"
+          }
+        }
+      }
+    },
+    "Side Quests": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quêtes secondaires"
+          }
+        }
+      }
+    },
+    "Side by side": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Côte à côte"
+          }
+        }
+      }
+    },
+    "Signs in to RetroAchievements and syncs your login token into Egg of Time so achievements unlock in-game (softcore). Your password is never saved.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous connecte à RetroAchievements et synchronise votre jeton dans Egg of Time afin que les succès se débloquent en jeu (softcore). Votre mot de passe n’est jamais enregistré."
+          }
+        }
+      }
+    },
+    "Single screen (SNES-style)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un écran (style SNES)"
+          }
+        }
+      }
+    },
+    "Size": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taille"
+          }
+        }
+      }
+    },
+    "Skip intro logos": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passer les logos d’introduction"
+          }
+        }
+      }
+    },
+    "Skip intro movie": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passer la cinématique d’introduction"
+          }
+        }
+      }
+    },
+    "Small": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Petite"
+          }
+        }
+      }
+    },
+    "Small font size": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Petite taille de police"
+          }
+        }
+      }
+    },
+    "Smooth": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lissé"
+          }
+        }
+      }
+    },
+    "Sound Effects": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Effets sonores"
+          }
+        }
+      }
+    },
+    "Sped up": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accélérée"
+          }
+        }
+      }
+    },
+    "Stacked (two screens)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empilés (deux écrans)"
+          }
+        }
+      }
+    },
+    "Start Chrono Trigger (⌘R)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lancer Chrono Trigger (⌘R)"
+          }
+        }
+      }
+    },
+    "Start Symphony of the Night (⌘R)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lancer Symphony of the Night (⌘R)"
+          }
+        }
+      }
+    },
+    "Startup": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Démarrage"
+          }
+        }
+      }
+    },
+    "Steam": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steam"
+          }
+        }
+      }
+    },
+    "Stop": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrêter"
+          }
+        }
+      }
+    },
+    "Stop the game (⌘.)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrêter le jeu (⌘.)"
+          }
+        }
+      }
+    },
+    "Stop the game?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrêter le jeu ?"
+          }
+        }
+      }
+    },
+    "Story": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Histoire"
+          }
+        }
+      }
+    },
+    "System (%@)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Système (%@)"
+          }
+        }
+      }
+    },
+    "Tech Points (TP) multiplier": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Multiplicateur de points de technique (PT)"
+          }
+        }
+      }
+    },
+    "That file isn't a 64 KiB Chrono Trigger DS save.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce fichier n’est pas une sauvegarde Chrono Trigger DS de 64 Kio."
+          }
+        }
+      }
+    },
+    "That folder already has an item named “%@”. Choose another folder.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce dossier contient déjà un élément nommé « %@ ». Choisissez un autre dossier."
+          }
+        }
+      }
+    },
+    "That save file is empty.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce fichier de sauvegarde est vide."
+          }
+        }
+      }
+    },
+    "The Egg of Time files of this profile are missing. Reinstall or update the profile.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les fichiers d’Egg of Time de ce profil sont manquants. Réinstallez ou mettez à jour le profil."
+          }
+        }
+      }
+    },
+    "The copy doesn't match the original (%@). The old folder is unchanged.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La copie ne correspond pas à l’original (%@). L’ancien dossier n’a pas changé."
+          }
+        }
+      }
+    },
+    "The disk with the data folder isn't connected. Connect it, then reopen Chrono Launcher Plus.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le disque contenant le dossier de données n’est pas connecté. Connectez-le puis rouvrez Chrono Launcher Plus."
+          }
+        }
+      }
+    },
+    "The disk with the data folder isn't connected. Connect it, then reopen Nocturne Launcher.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le disque contenant le dossier de données n’est pas connecté. Connectez-le puis rouvrez Nocturne Launcher."
+          }
+        }
+      }
+    },
+    "The downloaded archive didn't match its checksum and was removed. Try again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’archive téléchargée ne correspondait pas à sa somme de contrôle et a été supprimée. Réessayez."
+          }
+        }
+      }
+    },
+    "The downloaded archive doesn't contain Egg of Time.app.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’archive téléchargée ne contient pas Egg of Time.app."
+          }
+        }
+      }
+    },
+    "The downloaded image didn't match its checksum and was removed. Try again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’image téléchargée ne correspondait pas à sa somme de contrôle et a été supprimée. Réessayez."
+          }
+        }
+      }
+    },
+    "The downloaded image doesn't contain NocturneRecomp.app.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’image téléchargée ne contient pas NocturneRecomp.app."
+          }
+        }
+      }
+    },
+    "The game files are removed. Kept saves go to Kept Saves in the data folder with the profile's settings, so you can bring them back later.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les fichiers du jeu sont supprimés. Les sauvegardes gardées vont dans le dossier « Kept Saves » du dossier de données, avec les réglages du profil, pour les récupérer plus tard."
+          }
+        }
+      }
+    },
+    "The game left no log.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le jeu n’a laissé aucun journal."
+          }
+        }
+      }
+    },
+    "The game left nothing to report.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le jeu n’a rien laissé à signaler."
+          }
+        }
+      }
+    },
+    "The game stopped unexpectedly": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le jeu s’est arrêté de façon inattendue"
+          }
+        }
+      }
+    },
+    "The latest Egg of Time release doesn't include a macOS Apple silicon build.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La dernière version d’Egg of Time ne contient pas de version macOS Apple Silicon."
+          }
+        }
+      }
+    },
+    "The latest NocturneRecomp release doesn't include a macOS build for this Mac.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La dernière version de NocturneRecomp ne contient pas de version macOS pour ce Mac."
+          }
+        }
+      }
+    },
+    "The new language applies after a restart.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La nouvelle langue s’applique après un redémarrage."
+          }
+        }
+      }
+    },
+    "The profile files are removed. Kept saves go to Kept Saves in the data folder with the profile's settings, so you can bring them back later.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les fichiers du profil sont supprimés. Les sauvegardes conservées vont dans Kept Saves avec les réglages du profil."
+          }
+        }
+      }
+    },
+    "The release is missing a SHA-256 checksum, so it can't be verified.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La version n’a pas de somme de contrôle SHA-256 et ne peut pas être vérifiée."
+          }
+        }
+      }
+    },
+    "The saves of %@ are in Kept Saves, with its settings.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les sauvegardes de « %@ » sont dans « Kept Saves », avec ses réglages."
+          }
+        }
+      }
+    },
+    "There are no saves in this profile yet.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce profil n’a encore aucune sauvegarde."
+          }
+        }
+      }
+    },
+    "This ROM has been modified. Egg of Time needs an unmodified Chrono Trigger (USA, Europe, or Japan) dump.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette ROM a été modifiée. Egg of Time nécessite une copie non modifiée de Chrono Trigger (USA, Europe ou Japon)."
+          }
+        }
+      }
+    },
+    "This archive doesn't contain a valid Xbox 360 LIVE/STFS package.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette archive ne contient aucun paquet Xbox 360 LIVE/STFS valide."
+          }
+        }
+      }
+    },
+    "This archive has no .nds file in it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette archive ne contient aucun fichier .nds."
+          }
+        }
+      }
+    },
+    "This archive holds more than one ROM. Choose an archive with only Chrono Trigger.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette archive contient plusieurs ROM. Choisissez une archive contenant uniquement Chrono Trigger."
+          }
+        }
+      }
+    },
+    "This file is the wrong size for Chrono Trigger (Nintendo DS).": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce fichier n’a pas la bonne taille pour Chrono Trigger (Nintendo DS)."
+          }
+        }
+      }
+    },
+    "This is the ROM of “%@”, not Chrono Trigger.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C’est la ROM de « %@ », pas celle de Chrono Trigger."
+          }
+        }
+      }
+    },
+    "This isn't a Nintendo DS ROM. Choose a .nds, .zip or .7z file.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce n’est pas une ROM Nintendo DS. Choisissez un fichier .nds, .zip ou .7z."
+          }
+        }
+      }
+    },
+    "This isn't an Xbox 360 LIVE/STFS package. Choose your dumped XBLA file (no extension, .zip, or .7z).": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce n’est pas un paquet Xbox 360 LIVE/STFS. Choisissez votre fichier XBLA (sans extension, .zip ou .7z)."
+          }
+        }
+      }
+    },
+    "This package isn't a supported Symphony of the Night XBLA release (World or Japan).": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce paquet n’est pas une version XBLA prise en charge de Symphony of the Night (World ou Japon)."
+          }
+        }
+      }
+    },
+    "Tracked locally in local_achievements.ini while signed out of RetroAchievements.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suivis localement dans local_achievements.ini lorsque vous n’êtes pas connecté à RetroAchievements."
+          }
+        }
+      }
+    },
+    "Translation Patches (.ips, .bps, .xdelta)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Patchs de traduction (.ips, .bps, .xdelta)"
+          }
+        }
+      }
+    },
+    "Try Again": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réessayer"
+          }
+        }
+      }
+    },
+    "Ultrawide (21:9)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ultra-large (21:9)"
+          }
+        }
+      }
+    },
+    "Unable to back up saves.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de sauvegarder les parties."
+          }
+        }
+      }
+    },
+    "Unable to duplicate %@. %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de dupliquer « %1$@ ». %2$@"
+          }
+        }
+      }
+    },
+    "Unable to import that save file.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d’importer ce fichier de sauvegarde."
+          }
+        }
+      }
+    },
+    "Unable to install shaders: %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d’installer les shaders : %@"
+          }
+        }
+      }
+    },
+    "Unable to keep the saves of %@. Nothing was deleted.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de garder les sauvegardes de « %@ ». Rien n’a été supprimé."
+          }
+        }
+      }
+    },
+    "Unable to mount NocturneRecomp DMG: %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de monter l’image DMG de NocturneRecomp : %@"
+          }
+        }
+      }
+    },
+    "Unable to move the data. The old folder is unchanged.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de déplacer les données. L’ancien dossier n’a pas changé."
+          }
+        }
+      }
+    },
+    "Unable to prepare your ROM: %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de préparer votre ROM : %@"
+          }
+        }
+      }
+    },
+    "Unable to reach GitHub to download shaders.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de joindre GitHub pour télécharger les shaders."
+          }
+        }
+      }
+    },
+    "Unable to reach GitHub. Check your internet connection and try again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de joindre GitHub. Vérifiez votre connexion Internet et réessayez."
+          }
+        }
+      }
+    },
+    "Unable to read this file. It may be damaged.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de lire ce fichier. Il est peut-être endommagé."
+          }
+        }
+      }
+    },
+    "Unable to restore that backup.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de restaurer cette sauvegarde."
+          }
+        }
+      }
+    },
+    "Unable to save the report. There may not be enough space on the disk.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d’enregistrer le rapport. Le disque manque peut-être d’espace."
+          }
+        }
+      }
+    },
+    "Unable to set up the profile: %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de configurer le profil : %@"
+          }
+        }
+      }
+    },
+    "Unable to start Egg of Time: %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de lancer Egg of Time : %@"
+          }
+        }
+      }
+    },
+    "Unable to start NocturneRecomp: %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de lancer NocturneRecomp : %@"
+          }
+        }
+      }
+    },
+    "Unable to unpack Egg of Time: %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d’extraire Egg of Time : %@"
+          }
+        }
+      }
+    },
+    "Unlimited": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Illimitée"
+          }
+        }
+      }
+    },
+    "Unlocked": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Débloqué"
+          }
+        }
+      }
+    },
+    "Up": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haut"
+          }
+        }
+      }
+    },
+    "Update": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mettre à jour"
+          }
+        }
+      }
+    },
+    "Update Egg of Time": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mettre à jour Egg of Time"
+          }
+        }
+      }
+    },
+    "Update NocturneRecomp": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mettre à jour NocturneRecomp"
+          }
+        }
+      }
+    },
+    "Update Shaders": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mettre à jour les shaders"
+          }
+        }
+      }
+    },
+    "Update this profile to Egg of Time %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mettre à jour ce profil vers Egg of Time %@"
+          }
+        }
+      }
+    },
+    "Update this profile to NocturneRecomp %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mettre à jour ce profil vers NocturneRecomp %@"
+          }
+        }
+      }
+    },
+    "Updates": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mises à jour"
+          }
+        }
+      }
+    },
+    "Updates are off in this build.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les mises à jour sont désactivées dans cette version."
+          }
+        }
+      }
+    },
+    "V-Sync": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synchronisation verticale"
+          }
+        }
+      }
+    },
+    "Verifying Egg of Time %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérification d’Egg of Time %@"
+          }
+        }
+      }
+    },
+    "Verifying NocturneRecomp %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérification de NocturneRecomp %@"
+          }
+        }
+      }
+    },
+    "Version %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version %@"
+          }
+        }
+      }
+    },
+    "Volume": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volume"
+          }
+        }
+      }
+    },
+    "Wait for the install to finish to move the data folder.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attendez la fin de l’installation pour déplacer le dossier de données."
+          }
+        }
+      }
+    },
+    "What Chrono Launcher Plus does is written here: installs, updates, and each time the game starts or stops.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout ce que fait Chrono Launcher Plus s’inscrit ici : installations, mises à jour, et chaque lancement ou arrêt du jeu."
+          }
+        }
+      }
+    },
+    "What Nocturne Launcher does is written here: installs, updates, and each time the game starts or stops.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout ce que fait Nocturne Launcher s’inscrit ici : installations, mises à jour, et chaque lancement ou arrêt du jeu."
+          }
+        }
+      }
+    },
+    "What's New": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveautés"
+          }
+        }
+      }
+    },
+    "What's New in Egg of Time": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveautés d’Egg of Time"
+          }
+        }
+      }
+    },
+    "What's New in NocturneRecomp": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveautés de NocturneRecomp"
+          }
+        }
+      }
+    },
+    "What’s New in %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveautés de %@"
+          }
+        }
+      }
+    },
+    "What’s New in %@ %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveautés de %1$@ %2$@"
+          }
+        }
+      }
+    },
+    "Window": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fenêtre"
+          }
+        }
+      }
+    },
+    "Window & Screen": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fenêtre et écran"
+          }
+        }
+      }
+    },
+    "Window mode": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode de fenêtre"
+          }
+        }
+      }
+    },
+    "Windowed": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fenêtré"
+          }
+        }
+      }
+    },
+    "World": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "World"
+          }
+        }
+      }
+    },
+    "XBLA Packages": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paquets XBLA"
+          }
+        }
+      }
+    },
+    "XBLA package verified (%@)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paquet XBLA vérifié (%@)"
+          }
+        }
+      }
+    },
+    "Xbox": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xbox"
+          }
+        }
+      }
+    },
+    "Xbox 360 LIVE/STFS file (no extension), .zip, or .7z": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fichier Xbox 360 LIVE/STFS (sans extension), .zip ou .7z"
+          }
+        }
+      }
+    },
+    "Your ROM and existing saves were not changed.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre ROM et vos sauvegardes existantes n’ont pas été modifiées."
+          }
+        }
+      }
+    },
+    "Your ROM can't be found. If it was moved or deleted, choose it again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre ROM est introuvable. Si elle a été déplacée ou supprimée, choisissez-la de nouveau."
+          }
+        }
+      }
+    },
+    "Your ROM stays where it is and nothing is uploaded. USA, Europe, and Japan Nintendo DS dumps are supported.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre ROM reste là où elle est et rien n’est envoyé. Les copies Nintendo DS USA, Europe et Japon sont prises en charge."
+          }
+        }
+      }
+    },
+    "Your current CT.sav will be backed up first.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre fichier CT.sav actuel sera d’abord sauvegardé."
+          }
+        }
+      }
+    },
+    "Your game packages and existing saves were not changed.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vos paquets de jeu et vos sauvegardes existantes n’ont pas été modifiés."
+          }
+        }
+      }
+    },
+    "Zoom out": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dézoom"
+          }
+        }
+      }
+    },
+    "ds-decomp": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ds-decomp"
+          }
+        }
+      }
+    },
+    "less than a minute": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "moins d’une minute"
+          }
+        }
+      }
+    },
+    "×10": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "×10"
+          }
+        }
+      }
+    },
+    "×2": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "×2"
+          }
+        }
+      }
+    },
+    "×4": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "×4"
+          }
+        }
+      }
+    },
+    "×8": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "×8"
+          }
+        }
+      }
+    },
+    "•": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "•"
+          }
+        }
+      }
+    },
+    "日本語": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日本語"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
