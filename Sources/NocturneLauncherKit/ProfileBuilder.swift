@@ -88,15 +88,20 @@ public enum ProfileBuilder {
         }
     }
 
-    /// Extracts a verified XBLA package into `<profile>/assets/<release.folderName>/`.
+    /// Extracts a verified XBLA package (STFS or `.zar`) into `<profile>/assets/<release.folderName>/`.
     public static func installPackage(_ package: PackageCheck.Package, into profileDir: URL) async throws(Failure) {
         try ensureProfileDirectories(at: profileDir)
         let target = profileDir.appending(path: "assets/\(package.release.folderName)", directoryHint: .isDirectory)
         let fm = FileManager.default
         do {
-            let data = try await PackageCheck.readData(for: package)
             if fm.fileExists(atPath: target.path) { try fm.removeItem(at: target) }
-            try STFSExtractor.extract(data: data, into: target)
+            if package.kind == .zarTree {
+                let reader = try ZArchiveReader(url: package.url)
+                try reader.extract(into: target, stripPrefix: package.member)
+            } else {
+                let data = try await PackageCheck.readData(for: package)
+                try STFSExtractor.extract(data: data, into: target)
+            }
         } catch {
             throw .installFailed("\(error)")
         }

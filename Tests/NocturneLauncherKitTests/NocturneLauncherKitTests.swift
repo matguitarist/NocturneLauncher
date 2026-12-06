@@ -69,4 +69,65 @@ struct NocturneLauncherKitTests {
         let files = GameReport.files(profile: dir, sessionLog: nil)
         #expect(files.map(\.lastPathComponent) == ["nocturnerecomp.toml"])
     }
+
+    @Test("ZArchiveReader parses valid .zar footer, file tree, and uncompressed block")
+    func zArchiveRoundTrip() throws {
+        // Build a minimal valid ZArchive with a 64 KiB uncompressed block containing "default.xex".
+        let payload = Data("XEX2-TEST-PAYLOAD".utf8)
+        var block = Data(count: 65_536)
+        block.replaceSubrange(0..<payload.count, with: payload)
+
+        func be16(_ v: UInt16) -> Data { var x = v.bigEndian; return Data(bytes: &x, count: 2) }
+        func be32(_ v: UInt32) -> Data { var x = v.bigEndian; return Data(bytes: &x, count: 4) }
+        func be64(_ v: UInt64) -> Data { var x = v.bigEndian; return Data(bytes: &x, count: 8) }
+
+        var archive = Data()
+        let compOff = UInt64(archive.count)
+        archive.append(block)
+        let compSize = UInt64(block.count)
+
+        let recOff = UInt64(archive.count)
+        archive.append(be64(0)) // baseOffset
+        archive.append(be16(0xFFFF)) // block 0 = 65536 (uncompressed)
+        for _ in 1..<16 { archive.append(be16(0)) }
+        let recSize = UInt64(40)
+
+        let namesOff = UInt64(archive.count)
+        let xexName = Data("default.xex".utf8)
+        archive.append(UInt8(xexName.count))
+        archive.append(xexName)
+        let namesSize = UInt64(1 + xexName.count)
+
+        let treeOff = UInt64(archive.count)
+        // Root dir (index 0): nameOffset = 0x7FFFFFFF, start = 1, count = 1
+        archive.append(be32(0x7FFF_FFFF))
+        archive.append(be32(1))
+        archive.append(be32(1))
+        archive.append(be32(0))
+        // File (index 1): flag 0x80000000 | nameOffset 0, offset = 0, size = payload.count
+        archive.append(be32(0x8000_0000))
+        archive.append(be32(0))
+        archive.append(be32(UInt32(payload.count)))
+        archive.append(be32(0))
+        let treeSize = UInt64(32)
+
+        // 144-byte footer
+        archive.append(be64(compOff)); archive.append(be64(compSize))
+        archive.append(be64(recOff)); archive.append(be64(recSize))
+        archive.append(be64(namesOff)); archive.append(be64(namesSize))
+        archive.append(be64(treeOff)); archive.append(be64(treeSize))
+        archive.append(be64(0)); archive.append(be64(0)) // metaDir
+        archive.append(be64(0)); archive.append(be64(0)) // metaData
+        archive.append(Data(count: 32)) // integrity hash
+        archive.append(be64(UInt64(archive.count + 16)))
+        archive.append(be32(0x61bf_3a01))
+        archive.append(be32(0x169f_52d6))
+
+        #expect(ZArchiveReader.isZArchive(archive))
+        let reader = try ZArchiveReader(data: archive)
+        let entries = reader.listFiles()
+        #expect(entries.count == 1)
+        #expect(entries[0].path == "default.xex")
+        #expect(try reader.readFile(entries[0]) == payload)
+    }
 }

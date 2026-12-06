@@ -84,9 +84,10 @@ extension PackageCheck.Problem {
     var message: String {
         switch self {
         case .unreadable: String(localized: "Unable to read this file. It may be damaged.")
-        case .notXBLAPackage: String(localized: "This isn't an Xbox 360 LIVE/STFS package. Choose your dumped XBLA file (no extension, .zip, or .7z).")
-        case .archiveWithoutPackage: String(localized: "This archive doesn't contain a valid Xbox 360 LIVE/STFS package.")
+        case .notXBLAPackage: String(localized: "This isn't an Xbox 360 LIVE/STFS or .zar package. Choose your dumped XBLA file, .zar, .zip, or .7z.")
+        case .archiveWithoutPackage: String(localized: "This archive doesn't contain a valid Symphony of the Night XBLA package.")
         case .unsupportedRelease: String(localized: "This package isn't a supported Symphony of the Night XBLA release (World or Japan).")
+        case .missingZstd: String(localized: "Reading compressed .zar archives requires libzstd (install via Homebrew: brew install zstd).")
         }
     }
 }

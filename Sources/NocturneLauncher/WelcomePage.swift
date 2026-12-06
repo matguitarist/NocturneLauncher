@@ -158,7 +158,7 @@ struct WelcomePage: View {
 
     private var detail: String? {
         switch model.welcome {
-        case .empty: String(localized: "Xbox 360 LIVE/STFS file (no extension), .zip, or .7z")
+        case .empty: String(localized: "Xbox 360 LIVE/STFS file, .zar, .zip, or .7z")
         case .checking(let name), .failed(_, let name): name
         case .ready: model.packages.map(\.name).joined(separator: ", ")
         }

@@ -3041,6 +3041,16 @@
         }
       }
     },
+    "Reading compressed .zar archives requires libzstd (install via Homebrew: brew install zstd).": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La lecture des archives .zar compressées nécessite libzstd (installez via Homebrew : brew install zstd)."
+          }
+        }
+      }
+    },
     "Region": {
       "localizations": {
         "fr": {
@@ -4021,6 +4031,16 @@
         }
       }
     },
+    "This archive doesn't contain a valid Symphony of the Night XBLA package.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette archive ne contient aucun paquet XBLA valide de Symphony of the Night."
+          }
+        }
+      }
+    },
     "This archive doesn't contain a valid Xbox 360 LIVE/STFS package.": {
       "localizations": {
         "fr": {
@@ -4077,6 +4097,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ce n’est pas une ROM Nintendo DS. Choisissez un fichier .nds, .zip ou .7z."
+          }
+        }
+      }
+    },
+    "This isn't an Xbox 360 LIVE/STFS or .zar package. Choose your dumped XBLA file, .zar, .zip, or .7z.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce n’est pas un paquet Xbox 360 LIVE/STFS ou .zar. Choisissez votre fichier XBLA, .zar, .zip ou .7z."
           }
         }
       }
@@ -4637,6 +4667,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fichier Xbox 360 LIVE/STFS (sans extension), .zip ou .7z"
+          }
+        }
+      }
+    },
+    "Xbox 360 LIVE/STFS file, .zar, .zip, or .7z": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fichier Xbox 360 LIVE/STFS, .zar, .zip ou .7z"
           }
         }
       }
