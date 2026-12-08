@@ -69,8 +69,8 @@ extension AppModel {
             try Task.checkCancellation()
 
             if let targetID, let existing = profiles.first(where: { $0.uuid == targetID }) {
-                if ProfileFiles.hasSaves(profile: existing.folder) {
-                    if let zip = try? await SaveBackup.backup(saves: existing.savesFolder, into: DataFolder.backups(for: existing.uuid), profileName: existing.name, label: "before update") {
+                if ProfileFiles(.nocturne).hasSaves(game: existing.folder) {
+                    if let zip = try? await SaveBackup(.nocturne).backup(saves: existing.savesFolder, into: DataFolder.backups(for: existing.uuid), profileName: existing.name, label: "before update") {
                         log.post(.info, "Backed up saves before update: \(zip.lastPathComponent)", source: "Saves")
                     }
                 }

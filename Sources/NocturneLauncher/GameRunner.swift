@@ -88,8 +88,8 @@ extension AppModel {
         defer { startingGame = false }
         playFailure = nil
         lastGameFailure = nil
-        if autoBackupBeforePlay, ProfileFiles.hasSaves(profile: profile.folder) {
-            if let zip = try? await SaveBackup.backup(saves: profile.savesFolder, into: DataFolder.backups(for: profile.uuid), profileName: profile.name, label: "before play") {
+        if autoBackupBeforePlay, ProfileFiles(.nocturne).hasSaves(game: profile.folder) {
+            if let zip = try? await SaveBackup(.nocturne).backup(saves: profile.savesFolder, into: DataFolder.backups(for: profile.uuid), profileName: profile.name, label: "before play") {
                 log.post(.info, "Backed up saves before play: \(zip.lastPathComponent)", source: "Saves")
             }
         }

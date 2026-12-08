@@ -5,6 +5,8 @@ let package = Package(
     name: "NocturneLauncher",
     platforms: [.macOS(.v26)],
     dependencies: [
+        // Profile names and files, save backups, shared by my game launchers.
+        .package(url: "https://github.com/matguitarist/LauncherKit", from: "0.1.1"),
         // Sparkle updates, the language picker and window behavior, shared by my Mac apps. Brings Sparkle.
         .package(url: "https://github.com/matguitarist/AppShellKit", from: "0.1.0"),
         .package(url: "https://github.com/matguitarist/LogKit", from: "0.6.0"),
@@ -17,7 +19,7 @@ let package = Package(
     targets: [
         .target(
             name: "NocturneLauncherKit",
-            dependencies: [
+            dependencies: [.product(name: "LauncherKit", package: "LauncherKit"), 
                 .product(name: "LogKit", package: "LogKit"),
                 .product(name: "ProcessKit", package: "ProcessKit"),
                 .product(name: "ArchiveKit", package: "ArchiveKit"),

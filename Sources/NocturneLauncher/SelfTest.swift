@@ -24,15 +24,15 @@ extension SelfTest {
             let reloaded = GameSettings.load(from: GameSettings.file(in: tmpProfile))
             check("nocturnerecomp.toml round-trip", reloaded == settings)
 
-            let userDir = SaveBackup.savesFolder(profile: tmpProfile)
+            let userDir = SaveLayout.nocturne.saves(game: tmpProfile)
             try? FileManager.default.createDirectory(at: userDir, withIntermediateDirectories: true)
             let sampleSave = Data("sotn-save".utf8)
             try? sampleSave.write(to: userDir.appending(path: "save0.bin"))
             let backupDir = DataFolder.url.appending(path: "SelfTestBackups", directoryHint: .isDirectory)
-            if let zip = try? await SaveBackup.backup(saves: userDir, into: backupDir, profileName: "SelfTest") {
+            if let zip = try? await SaveBackup(.nocturne).backup(saves: userDir, into: backupDir, profileName: "SelfTest") {
                 check("save backup created", FileManager.default.fileExists(atPath: zip.path))
                 try? FileManager.default.removeItem(at: userDir.appending(path: "save0.bin"))
-                try? await SaveBackup.restore(zip, into: userDir)
+                try? await SaveBackup(.nocturne).restore(zip, into: userDir)
                 let restored = try? Data(contentsOf: userDir.appending(path: "save0.bin"))
                 check("save backup restored", restored == sampleSave)
             } else {

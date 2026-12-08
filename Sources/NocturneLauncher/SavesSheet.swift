@@ -18,7 +18,7 @@ extension AppModel {
         let name = profile.name
         let result = await Task.detached(priority: .userInitiated) { () async -> Result<URL, SaveBackup.Failure> in
             do throws(SaveBackup.Failure) {
-                return .success(try await SaveBackup.backup(saves: saves, into: folder, profileName: name, label: label))
+                return .success(try await SaveBackup(.nocturne).backup(saves: saves, into: folder, profileName: name, label: label))
             } catch {
                 return .failure(error)
             }
@@ -121,16 +121,16 @@ struct SavesSheet: View {
     }
 
     private func reload() {
-        backups = SaveBackup.list(in: DataFolder.backups(for: profile.uuid))
+        backups = SaveBackup(.nocturne).list(in: DataFolder.backups(for: profile.uuid))
     }
 
     private func restore(_ item: SaveBackup.Backup) async {
-        if ProfileFiles.hasSaves(profile: profile.folder) {
+        if ProfileFiles(.nocturne).hasSaves(game: profile.folder) {
             await model.backupSaves(for: profile, label: "before restore")
         }
         let saves = profile.savesFolder
         let result = await Task.detached(priority: .userInitiated) { () async -> Result<Void, SaveBackup.Failure> in
-            do throws(SaveBackup.Failure) { try await SaveBackup.restore(item.url, into: saves); return .success(()) } catch { return .failure(error) }
+            do throws(SaveBackup.Failure) { try await SaveBackup(.nocturne).restore(item.url, into: saves); return .success(()) } catch { return .failure(error) }
         }.value
         switch result {
         case .success:
