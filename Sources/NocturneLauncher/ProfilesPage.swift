@@ -84,47 +84,24 @@ extension AppModel {
     }
 }
 
-enum ProfileMessage: Equatable {
-    case kept(name: String, folder: URL)
-    case failed(String)
-}
-
+/// Every profile with its version and play stats (S-032), in LauncherKitUI's table. Double-click plays it.
 struct ProfilesPage: View {
     @Environment(AppModel.self) private var model
     @Query(sort: \Profile.installedAt, order: .reverse) private var profiles: [Profile]
-    @State private var selected: PersistentIdentifier?
 
     var body: some View {
         @Bindable var model = model
-        let current = model.currentProfile?.uuid
-        Table(profiles, selection: $selected) {
-            TableColumn("Name") { profile in
-                Text(profile.name)
-                    .fontWeight(profile.uuid == current ? .semibold : .regular)
-                    .help(profile.uuid == current ? String(localized: "On the Play page") : "")
-            }
-            .width(min: 140, ideal: 240)
-            TableColumn("NocturneRecomp") { Text(verbatim: $0.gameVersion) }
-                .width(min: 96, ideal: 112)
-            TableColumn("Last Played") { Text(PlayStats.lastPlayed($0.lastPlayedAt)) }
-                .width(min: 96, ideal: 160)
-            TableColumn("Play Time") { Text($0.playTime > 0 ? PlayStats.playTime($0.playTime) : "—") }
-                .width(min: 72, ideal: 108)
+        ProfilesTable(profiles, current: model.currentProfile?.uuid, message: $model.profileMessage,
+                      versionTitle: String(localized: "NocturneRecomp"),
+                      emptySymbol: SidebarItem.profiles.symbol,
+                      emptyMessage: String(localized: "Install NocturneRecomp from the Play page."),
+                      select: { profile in model.selection = profile.uuid },
+                      play: { profile in
+                          model.selection = profile.uuid
+                          model.sidebar = .play
+                      }) { profile in
+            ProfileActions(profile: profile)
         }
-        .contextMenu(forSelectionType: PersistentIdentifier.self) { ids in
-            if let profile = profiles.first(where: { ids.contains($0.id) }) {
-                ProfileActions(profile: profile)
-            }
-        } primaryAction: { ids in
-            if let profile = profiles.first(where: { ids.contains($0.id) }) {
-                model.selection = profile.uuid
-                model.sidebar = .play
-            }
-        }
-        .onChange(of: selected) { _, id in
-            if let profile = profiles.first(where: { $0.id == id }) { model.selection = profile.uuid }
-        }
-        .onAppear { selected = model.currentProfile?.id }
         .toolbar {
             ToolbarItem {
                 Button("New Profile", systemImage: "plus") {
@@ -134,44 +111,6 @@ struct ProfilesPage: View {
                 .disabled(model.install != nil || model.isPlaying)
                 .help("Create a new isolated NocturneRecomp profile")
             }
-        }
-        .overlay {
-            if profiles.isEmpty {
-                ContentUnavailableView(
-                    "No Profiles",
-                    systemImage: SidebarItem.profiles.symbol,
-                    description: Text("Install NocturneRecomp from the Play page.")
-                )
-            }
-        }
-        .safeAreaInset(edge: .bottom, spacing: 0) { notice }
-        .navigationTitle("Profiles")
-    }
-
-    @ViewBuilder private var notice: some View {
-        switch model.profileMessage {
-        case .kept(let name, let folder):
-            HStack(spacing: Space.md) {
-                Label("The saves of \(name) are in Kept Saves, with its settings.", systemImage: "tray.full")
-                Spacer(minLength: Space.lg)
-                Button("Show in Finder") { NSWorkspace.shared.activateFileViewerSelecting([folder]) }
-                Button("Done") { model.profileMessage = nil }
-            }
-            .padding(.horizontal, Space.lg)
-            .padding(.vertical, Space.md)
-            .background(.bar)
-        case .failed(let text):
-            HStack(spacing: Space.md) {
-                Label(text, systemImage: "exclamationmark.triangle.fill")
-                    .symbolRenderingMode(.multicolor)
-                Spacer(minLength: Space.lg)
-                Button("Done") { model.profileMessage = nil }
-            }
-            .padding(.horizontal, Space.lg)
-            .padding(.vertical, Space.md)
-            .background(.bar)
-        case nil:
-            EmptyView()
         }
     }
 }
@@ -198,9 +137,9 @@ struct ProfileActions: View {
     }
 }
 
+/// The Saves sheet, and LauncherKitUI's Rename and Delete dialogs, so the menu bar and the Profiles page share them.
 struct ProfileDialogs: ViewModifier {
     @Environment(AppModel.self) private var model
-    @State private var newName = ""
 
     func body(content: Content) -> some View {
         @Bindable var model = model
@@ -208,23 +147,11 @@ struct ProfileDialogs: ViewModifier {
             .sheet(item: $model.backupsFor, onDismiss: { model.backupMessage = nil; model.backupError = nil }) { profile in
                 SavesSheet(profile: profile)
             }
-            .alert("Rename Profile", isPresented: Binding(get: { model.renameTarget != nil }, set: { if !$0 { model.renameTarget = nil } })) {
-                TextField("Name", text: $newName)
-                Button("Rename") { if let profile = model.renameTarget { model.rename(profile, to: newName) } }
-                    .keyboardShortcut(.defaultAction)
-                Button("Cancel", role: .cancel) {}
-            }
-            .onChange(of: model.renameTarget?.uuid) { newName = model.renameTarget?.name ?? "" }
-            .confirmationDialog(
-                model.deleteTarget.map { String(localized: "Delete \($0.name)?") } ?? "",
-                isPresented: Binding(get: { model.deleteTarget != nil }, set: { if !$0 { model.deleteTarget = nil } })
-            ) {
-                Button("Delete, Keep Saves") { if let profile = model.deleteTarget { model.delete(profile, keepSaves: true) } }
-                    .keyboardShortcut(.defaultAction)
-                Button("Delete Profile and Saves", role: .destructive) { if let profile = model.deleteTarget { model.delete(profile, keepSaves: false) } }
-                Button("Cancel", role: .cancel) {}
-            } message: {
-                Text("The profile files are removed. Kept saves go to Kept Saves in the data folder with the profile's settings, so you can bring them back later.")
-            }
+            .profileDialogs(rename: $model.renameTarget, delete: $model.deleteTarget,
+                            deleteMessage: String(localized: "The profile files are removed. Kept saves go to Kept Saves in the data folder with the profile's settings, so you can bring them back later."),
+                            onRename: { model.rename($0, to: $1) },
+                            onDelete: { model.delete($0, keepSaves: $1) })
     }
 }
+
+extension Profile: LauncherProfile {}
