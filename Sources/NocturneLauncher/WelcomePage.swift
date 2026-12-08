@@ -4,84 +4,26 @@ import UniformTypeIdentifiers
 
 struct WelcomePage: View {
     @Environment(AppModel.self) private var model
-    @State private var dropTargeted = false
 
     var body: some View {
         @Bindable var model = model
-        VStack(spacing: Space.xxl) {
-            VStack(spacing: Space.sm) {
-                Text("Play Symphony of the Night on This Mac")
-                    .font(.largeTitle.bold())
-                    .multilineTextAlignment(.center)
-                Text("Nocturne Launcher installs NocturneRecomp, a native static recompilation of Castlevania: Symphony of the Night (XBLA), using your own game package.")
-                    .foregroundStyle(.secondary)
-                    .multilineTextAlignment(.center)
-                    .frame(maxWidth: 480)
-            }
-            dropZone
+        LauncherWelcome(title: String(localized: "Play Symphony of the Night on This Mac"),
+                        subtitle: String(localized: "Nocturne Launcher installs NocturneRecomp, a native static recompilation of Castlevania: Symphony of the Night (XBLA), using your own game package."),
+                        subtitleWidth: 480,
+                        announcement: title,
+                        back: model.forceWelcome && model.currentProfile != nil ? { model.forceWelcome = false } : nil) {
+            RomDropZone(verdict: verdict, isChecking: isChecking, title: title, detail: detail,
+                        accessibilityLabel: String(localized: "Choose your XBLA package"),
+                        accent: Palette.accent, cornerRadius: Radius.card, padding: Space.xxl,
+                        choose: { model.showChooser = true }, drop: { url in Task { await model.choose(url) } },
+                        decorate: { AnyView($0.gridProbe("drop-content", area: "drop-zone")) })
+                .gridArea("drop-zone", inset: Space.xxl)
+        } footer: {
             footer
-            if model.forceWelcome, model.currentProfile != nil {
-                Button("Back to Play") { model.forceWelcome = false }
-                    .buttonStyle(.borderless)
-                    .keyboardShortcut(.cancelAction)
-            }
         }
-        .padding(Space.section)
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
         .fileImporter(isPresented: $model.showChooser, allowedContentTypes: [.item]) { result in
             if case .success(let url) = result { Task { await model.choose(url) } }
         }
-        .onChange(of: model.welcome) {
-            AccessibilityNotification.Announcement(title).post()
-        }
-    }
-
-    private var dropZone: some View {
-        Button { if !isChecking { model.showChooser = true } } label: {
-            VStack(spacing: Space.md) {
-                Group {
-                    if isChecking {
-                        ProgressView().controlSize(.large)
-                    } else {
-                        Image(systemName: symbol)
-                            .font(.system(size: 40))
-                            .foregroundStyle(symbolStyle)
-                    }
-                }
-                .frame(height: 48)
-                Text(title)
-                    .font(.headline)
-                    .foregroundStyle(.primary)
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
-                if let detail {
-                    Text(detail)
-                        .font(.callout)
-                        .foregroundStyle(.secondary)
-                        .lineLimit(1)
-                        .truncationMode(.middle)
-                }
-            }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .gridProbe("drop-content", area: "drop-zone")
-            .padding(Space.xxl)
-            .frame(width: 440, height: 216)
-            .cardBackground(highlighted: dropTargeted)
-            .gridArea("drop-zone", inset: Space.xxl)
-            .overlay {
-                RoundedRectangle(cornerRadius: Radius.card, style: .continuous)
-                    .strokeBorder(dropTargeted ? Palette.accent : borderColor, style: StrokeStyle(lineWidth: 2, dash: [8, 4]))
-            }
-            .contentShape(.rect(cornerRadius: Radius.card, style: .continuous))
-        }
-        .buttonStyle(.plain)
-        .accessibilityLabel("Choose your XBLA package")
-        .accessibilityValue(title)
-        .dropDestination(for: URL.self) { urls, _ in
-            guard let url = urls.first, !isChecking else { return false }
-            Task { await model.choose(url) }
-            return true
-        } isTargeted: { dropTargeted = $0 }
     }
 
     @ViewBuilder private var footer: some View {
@@ -119,31 +61,15 @@ struct WelcomePage: View {
         }
     }
 
-    private var isChecking: Bool { model.isCheckingPackage }
-
-    private var symbol: String {
+    private var verdict: RomVerdict? {
         switch model.welcome {
-        case .ready: "checkmark.circle.fill"
-        case .failed: "xmark.octagon.fill"
-        case .empty, .checking: "arrow.down.doc"
-        }
-    }
-
-    private var verdictColor: Color? {
-        switch model.welcome {
-        case .ready: .green
-        case .failed: .red
+        case .ready: .match
+        case .failed: .wrongGame
         case .empty, .checking: nil
         }
     }
 
-    private var symbolStyle: AnyShapeStyle {
-        verdictColor.map { AnyShapeStyle($0) } ?? AnyShapeStyle(.secondary)
-    }
-
-    private var borderColor: Color {
-        verdictColor?.opacity(0.7) ?? Color.secondary.opacity(0.4)
-    }
+    private var isChecking: Bool { model.isCheckingPackage }
 
     private var title: String {
         switch model.welcome {
