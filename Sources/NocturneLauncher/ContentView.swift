@@ -335,7 +335,7 @@ struct FailureBanner: View {
             HStack(spacing: Space.md) {
                 Button("Show Log") { model.showGameLog() }
                     .help("Read what NocturneRecomp wrote before it stopped")
-                Button("Report a Problem") { model.reportProblem() }
+                Button("Report a Problem") { Task { await model.reportProblem() } }
                     .help("Save the log and settings to a zip on your Desktop, without game files")
             }
             .padding(.leading, Space.xxl)

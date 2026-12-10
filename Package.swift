@@ -48,6 +48,8 @@ let package = Package(
                 "NocturneLauncherKit",
                 .product(name: "ProcessKit", package: "ProcessKit"),
                 .product(name: "DownloadKit", package: "DownloadKit"),
+                .product(name: "ArchiveKit", package: "ArchiveKit"),
+                .product(name: "LogKit", package: "LogKit"),
             ]
         ),
     ]

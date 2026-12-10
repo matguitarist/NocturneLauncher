@@ -59,10 +59,10 @@ extension AppModel {
         profileMessage = nil
         let name = profile.name
         if keepSaves, ProfileFiles(.nocturne).hasSaves(game: profile.folder) {
-            let kept = DataFolder.keptSaves.appending(path: ProfileName.dated(name, date: .now), directoryHint: .isDirectory)
+            let wanted = DataFolder.keptSaves.appending(path: ProfileName.dated(name, date: .now), directoryHint: .isDirectory)
             do {
-                try? fm.removeItem(at: kept)
-                try ProfileFiles(.nocturne).keepSaves(game: profile.folder, in: kept)
+                // keepSaves makes a new folder ("… 2" when the name is taken) and returns it; earlier kept saves stay.
+                let kept = try ProfileFiles(.nocturne).keepSaves(game: profile.folder, in: wanted)
                 let backups = DataFolder.backups(for: profile.uuid)
                 if fm.fileExists(atPath: backups.path) { try? fm.moveItem(at: backups, to: kept.appending(path: "Backups", directoryHint: .isDirectory)) }
                 profileMessage = .kept(name: name, folder: kept)

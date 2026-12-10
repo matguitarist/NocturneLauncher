@@ -140,26 +140,40 @@ public enum PackageCheck {
     }
 
     private static func readArchive(_ url: URL, kind: Kind) async throws(Problem) -> (String, Data) {
+        if kind == .zip { return try await readZip(url) }
         let entries: [String]
         do {
-            entries = kind == .zip ? try Zip.names(url) : try await AnyArchive.names(url)
+            entries = try await AnyArchive.names(url)
         } catch {
             throw .unreadable
         }
-        let candidates = entries.filter { !$0.hasSuffix("/") && !$0.hasPrefix("__MACOSX/") }
-        for entry in candidates {
-            let data: Data
-            do {
-                data = kind == .zip
-                    ? try await Zip.read(entry, from: url, limit: maxBytes)
-                    : try await AnyArchive.read(entry, from: url, limit: maxBytes)
-            } catch {
-                continue
-            }
+        for entry in entries where isCandidate(entry) {
+            guard let data = try? await AnyArchive.read(entry, from: url, limit: maxBytes) else { continue }
             if STFSExtractor.isSTFS(data) {
                 return (entry, data)
             }
         }
         throw .archiveWithoutPackage
+    }
+
+    /// A zip's directory is read once (`Zip.open`), then each candidate entry by `Entry`.
+    private static func readZip(_ url: URL) async throws(Problem) -> (String, Data) {
+        let zip: Zip.Opened
+        do {
+            zip = try Zip.open(url)
+        } catch {
+            throw .unreadable
+        }
+        for entry in zip.entries where !entry.isDirectory && isCandidate(entry.name) {
+            guard let data = try? await zip.read(entry, limit: maxBytes) else { continue }
+            if STFSExtractor.isSTFS(data) {
+                return (entry.name, data)
+            }
+        }
+        throw .archiveWithoutPackage
+    }
+
+    private static func isCandidate(_ name: String) -> Bool {
+        !name.hasSuffix("/") && !name.hasPrefix("__MACOSX/")
     }
 }

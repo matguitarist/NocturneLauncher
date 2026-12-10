@@ -162,7 +162,7 @@ extension AppModel {
     }
 
     @discardableResult
-    func reportProblem(reveal: Bool = true) -> URL? {
+    func reportProblem(reveal: Bool = true) async -> URL? {
         guard let failure = lastGameFailure else { return nil }
         let profile = currentProfile
         let files = GameReport.files(profile: failure.profileFolder, sessionLog: failure.log)
@@ -180,7 +180,7 @@ extension AppModel {
         let folder = Self.reportFolder
         try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
         do {
-            let zip = try GameReport.makeZip(files: files, about: about, in: folder)
+            let zip = try await GameReport.makeZip(files: files, about: about, in: folder)
             log.post(.info, "Saved a problem report with \(files.count) files: \(zip.path)", source: "Report")
             if reveal { NSWorkspace.shared.activateFileViewerSelecting([zip]) }
             reportError = nil

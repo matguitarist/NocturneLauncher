@@ -1,4 +1,6 @@
+import ArchiveKit
 import Foundation
+import LogKit
 import NocturneLauncherKit
 import Testing
 
@@ -68,6 +70,29 @@ struct NocturneLauncherKitTests {
         try Data("fullscreen = false\n".utf8).write(to: GameSettings.file(in: dir))
         let files = GameReport.files(profile: dir, sessionLog: nil)
         #expect(files.map(\.lastPathComponent) == ["nocturnerecomp.toml"])
+    }
+
+    @Test("The game log reads sources, times and levels, and a bad time doesn't crash")
+    func gameLog() {
+        let document = GameReport.parser.parse("[host +1.5s] renderer initialized\n[host +infs] fatal: lost device\nplain warning: slow\n")
+        #expect(document.entries.map(\.source) == ["host", "host +infs", ""])
+        #expect(document.entries.map(\.level) == [.info, .error, .warning])
+        #expect(document.entries.map(\.time) == ["00:00:01", "00:00:01", "00:00:01"])
+    }
+
+    @Test("A report zip holds about.txt and the log, never the DMG")
+    func reportZip() async throws {
+        let dir = FileManager.default.temporaryDirectory.appending(path: "NocturneZipTest-\(UUID().uuidString)", directoryHint: .isDirectory)
+        defer { try? FileManager.default.removeItem(at: dir) }
+        try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        let log = dir.appending(path: "session.log")
+        let dmg = dir.appending(path: "game.dmg")
+        try Data("[host +0.1s] ok\n".utf8).write(to: log)
+        try Data("dmg".utf8).write(to: dmg)
+        let zip = try await GameReport.makeZip(files: [log, dmg], about: "about", in: dir)
+        #expect(zip.lastPathComponent.hasPrefix("\(Game.port) report "))
+        let names = try Zip.names(zip).sorted()
+        #expect(names == ["about.txt", "session.log"])
     }
 
     @Test("ZArchiveReader parses valid .zar footer, file tree, and uncompressed block")
