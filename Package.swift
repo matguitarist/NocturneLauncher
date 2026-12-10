@@ -6,15 +6,15 @@ let package = Package(
     platforms: [.macOS(.v26)],
     dependencies: [
         // Profile names and files, save backups, shared by my game launchers.
-        .package(url: "https://github.com/matguitarist/LauncherKit", from: "0.3.0"),
+        .package(url: "https://github.com/matguitarist/LauncherKit", from: "0.4.0"),
         // Sparkle updates, the language picker and window behavior, shared by my Mac apps. Brings Sparkle.
-        .package(url: "https://github.com/matguitarist/AppShellKit", from: "0.2.0"),
-        .package(url: "https://github.com/matguitarist/LogKit", from: "0.6.0"),
-        .package(url: "https://github.com/matguitarist/ProcessKit", from: "0.2.1"),
-        .package(url: "https://github.com/matguitarist/ArchiveKit", from: "0.2.0"),
-        .package(url: "https://github.com/matguitarist/DownloadKit", from: "0.2.0"),
-        .package(url: "https://github.com/matguitarist/FileKit", from: "0.2.0"),
-        .package(url: "https://github.com/matguitarist/AppTestKit", from: "0.2.0"),
+        .package(url: "https://github.com/matguitarist/AppShellKit", from: "0.3.0"),
+        .package(url: "https://github.com/matguitarist/LogKit", from: "0.7.0"),
+        .package(url: "https://github.com/matguitarist/ProcessKit", from: "0.3.0"),
+        .package(url: "https://github.com/matguitarist/ArchiveKit", from: "0.3.0"),
+        .package(url: "https://github.com/matguitarist/DownloadKit", from: "0.3.0"),
+        .package(url: "https://github.com/matguitarist/FileKit", from: "0.3.0"),
+        .package(url: "https://github.com/matguitarist/AppTestKit", from: "0.3.0"),
     ],
     targets: [
         .target(
