@@ -11,10 +11,10 @@ let package = Package(
         .package(url: "https://github.com/matguitarist/AppShellKit", from: "0.3.0"),
         .package(url: "https://github.com/matguitarist/LogKit", from: "0.7.0"),
         .package(url: "https://github.com/matguitarist/ProcessKit", from: "0.3.0"),
-        .package(url: "https://github.com/matguitarist/ArchiveKit", from: "0.3.0"),
+        .package(url: "https://github.com/matguitarist/ArchiveKit", from: "0.3.1"),
         .package(url: "https://github.com/matguitarist/DownloadKit", from: "0.3.0"),
         .package(url: "https://github.com/matguitarist/FileKit", from: "0.3.0"),
-        .package(url: "https://github.com/matguitarist/AppTestKit", from: "0.3.0"),
+        .package(url: "https://github.com/matguitarist/AppTestKit", from: "0.3.1"),
     ],
     targets: [
         .target(
