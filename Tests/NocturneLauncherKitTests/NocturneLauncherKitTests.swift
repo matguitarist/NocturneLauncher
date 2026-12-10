@@ -155,4 +155,61 @@ struct NocturneLauncherKitTests {
         #expect(entries[0].path == "default.xex")
         #expect(try reader.readFile(entries[0]) == payload)
     }
+
+    @Test("Reinstalling a package that fails keeps the installed game")
+    func aFailedReinstallKeepsTheInstalledGame() async throws {
+        let fm = FileManager.default
+        let dir = fm.temporaryDirectory.appending(path: "nocturne-reinstall-\(UUID().uuidString)", directoryHint: .isDirectory)
+        defer { try? fm.removeItem(at: dir) }
+        let profile = dir.appending(path: "Profiles/one", directoryHint: .isDirectory)
+        let installed = profile.appending(path: "assets/\(XBLARelease.world.folderName)", directoryHint: .isDirectory)
+        try fm.createDirectory(at: installed, withIntermediateDirectories: true)
+        try Data("xex".utf8).write(to: installed.appending(path: "default.xex"))
+        let broken = dir.appending(path: "broken.zar")
+        try Data("not a zarchive".utf8).write(to: broken)
+        let package = PackageCheck.Package(url: broken, release: .world, kind: .zarTree, member: "", xexSHA256: XBLARelease.world.xexSHA256)
+        await #expect(throws: ProfileBuilder.Failure.self) { try await ProfileBuilder.installPackage(package, into: profile) }
+        #expect((try? String(contentsOf: installed.appending(path: "default.xex"), encoding: .utf8)) == "xex")
+        #expect(ProfileBuilder.installedReleases(in: profile) == [.world])
+        #expect(try fm.contentsOfDirectory(atPath: profile.appending(path: "assets").path) == [XBLARelease.world.folderName])
+    }
+
+    @Test("Adding a mod again that fails to copy keeps the mod that was there")
+    func aFailedModCopyKeepsTheOldMod() throws {
+        let fm = FileManager.default
+        let dir = fm.temporaryDirectory.appending(path: "nocturne-mod-\(UUID().uuidString)", directoryHint: .isDirectory)
+        let source = dir.appending(path: "Incoming/Mod", directoryHint: .isDirectory)
+        let unreadable = source.appending(path: "zz-unreadable")
+        defer {
+            try? fm.setAttributes([.posixPermissions: 0o644], ofItemAtPath: unreadable.path)
+            try? fm.removeItem(at: dir)
+        }
+        let profile = dir.appending(path: "Profiles/one", directoryHint: .isDirectory)
+        let old = ModFiles.folder(in: profile).appending(path: "Mod", directoryHint: .isDirectory)
+        try fm.createDirectory(at: old, withIntermediateDirectories: true)
+        try Data("mine".utf8).write(to: old.appending(path: "settings.ini"))
+        try fm.createDirectory(at: source, withIntermediateDirectories: true)
+        try Data("a".utf8).write(to: source.appending(path: "a.txt"))
+        try Data("z".utf8).write(to: unreadable)
+        try fm.setAttributes([.posixPermissions: 0o000], ofItemAtPath: unreadable.path)
+        #expect(throws: (any Error).self) { try ModFiles.add(source, to: profile) }
+        #expect((try? String(contentsOf: old.appending(path: "settings.ini"), encoding: .utf8)) == "mine")
+        #expect(try fm.contentsOfDirectory(atPath: ModFiles.folder(in: profile).path) == ["Mod"])
+    }
+
+    @Test("Adding a mod again replaces it and leaves nothing beside it")
+    func addingAModAgainReplacesIt() throws {
+        let fm = FileManager.default
+        let dir = fm.temporaryDirectory.appending(path: "nocturne-mod-\(UUID().uuidString)", directoryHint: .isDirectory)
+        defer { try? fm.removeItem(at: dir) }
+        let profile = dir.appending(path: "Profiles/one", directoryHint: .isDirectory)
+        let source = dir.appending(path: "Incoming/Mod", directoryHint: .isDirectory)
+        try fm.createDirectory(at: source, withIntermediateDirectories: true)
+        try Data("v1".utf8).write(to: source.appending(path: "mod.ini"))
+        let dst = try ModFiles.add(source, to: profile)
+        try Data("v2".utf8).write(to: source.appending(path: "mod.ini"))
+        #expect(try ModFiles.add(source, to: profile) == dst)
+        #expect((try? String(contentsOf: dst.appending(path: "mod.ini"), encoding: .utf8)) == "v2")
+        #expect(try fm.contentsOfDirectory(atPath: ModFiles.folder(in: profile).path) == ["Mod"])
+    }
 }

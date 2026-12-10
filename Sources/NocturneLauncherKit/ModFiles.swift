@@ -39,8 +39,23 @@ public enum ModFiles {
         let dir = folder(in: profileFolder)
         try fm.createDirectory(at: dir, withIntermediateDirectories: true)
         let dst = dir.appending(path: source.lastPathComponent)
-        if fm.fileExists(atPath: dst.path) { try fm.removeItem(at: dst) }
-        try fm.copyItem(at: source, to: dst)
+        // Copied beside it and swapped in one step, so a copy that fails keeps the mod that was there; never remove
+        // it first. The dot names keep the copy and the old mod out of the list and away from the game.
+        let incoming = dir.appending(path: ".\(source.lastPathComponent).incoming-\(UUID().uuidString)")
+        do {
+            try fm.copyItem(at: source, to: incoming)
+            if fm.fileExists(atPath: dst.path) {
+                let old = dir.appending(path: ".\(source.lastPathComponent).old")
+                try? fm.removeItem(at: old)
+                _ = try fm.replaceItemAt(dst, withItemAt: incoming, backupItemName: old.lastPathComponent, options: .withoutDeletingBackupItem)
+                try? fm.removeItem(at: old)
+            } else {
+                try fm.moveItem(at: incoming, to: dst)
+            }
+        } catch {
+            try? fm.removeItem(at: incoming)
+            throw error
+        }
         return dst
     }
 

@@ -93,16 +93,29 @@ public enum ProfileBuilder {
         try ensureProfileDirectories(at: profileDir)
         let target = profileDir.appending(path: "assets/\(package.release.folderName)", directoryHint: .isDirectory)
         let fm = FileManager.default
+        // Extracted beside the installed game and swapped in one step, so a failure keeps the installed game whole;
+        // never remove it first (removeItem stops halfway at a file it can't delete, and a failed extraction left nothing).
+        let staging = target.deletingLastPathComponent().appending(path: ".\(package.release.folderName).partial", directoryHint: .isDirectory)
+        try? fm.removeItem(at: staging)
         do {
-            if fm.fileExists(atPath: target.path) { try fm.removeItem(at: target) }
             if package.kind == .zarTree {
                 let reader = try ZArchiveReader(url: package.url)
-                try reader.extract(into: target, stripPrefix: package.member)
+                try reader.extract(into: staging, stripPrefix: package.member)
             } else {
                 let data = try await PackageCheck.readData(for: package)
-                try STFSExtractor.extract(data: data, into: target)
+                try STFSExtractor.extract(data: data, into: staging)
+            }
+            if fm.fileExists(atPath: target.path) {
+                // The old copy is kept aside until the swap is done, then deleted as far as it can be.
+                let old = target.deletingLastPathComponent().appending(path: ".\(package.release.folderName).old", directoryHint: .isDirectory)
+                try? fm.removeItem(at: old)
+                _ = try fm.replaceItemAt(target, withItemAt: staging, backupItemName: old.lastPathComponent, options: .withoutDeletingBackupItem)
+                try? fm.removeItem(at: old)
+            } else {
+                try fm.moveItem(at: staging, to: target)
             }
         } catch {
+            try? fm.removeItem(at: staging)
             throw .installFailed("\(error)")
         }
     }
