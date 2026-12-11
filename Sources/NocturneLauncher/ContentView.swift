@@ -146,55 +146,15 @@ struct UpdateBanner: View {
 }
 
 struct GameReleaseNotesSheet: View {
-    @Environment(\.dismiss) private var dismiss
     let notes: [UpdateCheck.Notes]
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 0) {
-            VStack(alignment: .leading, spacing: Space.xs) {
-                Text("What's New in NocturneRecomp")
-                    .font(.title2.bold())
-            }
-            .padding(Space.lg)
-            Divider()
-            ScrollView {
-                VStack(alignment: .leading, spacing: Space.lg) {
-                    ForEach(notes, id: \.version) { item in
-                        VStack(alignment: .leading, spacing: Space.sm) {
-                            HStack {
-                                Text("Version \(item.version)").font(.headline)
-                                Spacer()
-                                if let page = item.page {
-                                    Link("GitHub", destination: page).font(.callout)
-                                }
-                            }
-                            ForEach(Array(ReleaseNotes.blocks(item.body).enumerated()), id: \.offset) { _, block in
-                                switch block {
-                                case .heading(let text):
-                                    Text(text).font(.subheadline.bold()).padding(.top, Space.xs)
-                                case .paragraph(let text):
-                                    Text(text).font(.callout).foregroundStyle(.secondary)
-                                case .bullet(let text):
-                                    HStack(alignment: .top, spacing: Space.sm) {
-                                        Text("•").foregroundStyle(.secondary)
-                                        Text(text).font(.callout)
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-                .padding(Space.lg)
-            }
-            Divider()
-            HStack {
-                Spacer()
-                Button("Done") { dismiss() }
-                    .keyboardShortcut(.defaultAction)
-            }
-            .padding(Space.lg)
-        }
-        .frame(width: 520, height: 480)
+        WhatsNewSheet(
+            title: String(localized: "What's New in NocturneRecomp"),
+            versions: notes.map(\.versionChanges),
+            repo: GameRelease.upstream,
+            accentText: Palette.accentText
+        )
     }
 }
 
