@@ -421,6 +421,16 @@
         }
       }
     },
+    "Automatic Updates": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mises à jour automatiques"
+          }
+        }
+      }
+    },
     "Back Up Now": {
       "localizations": {
         "fr": {
@@ -1591,7 +1601,7 @@
         }
       }
     },
-    "Fullscreen": {
+    "Full screen": {
       "localizations": {
         "fr": {
           "stringUnit": {
@@ -1647,6 +1657,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Journal du jeu"
+          }
+        }
+      }
+    },
+    "Game language": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langue du jeu"
           }
         }
       }
@@ -1777,16 +1797,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ importée sous le nom CT.sav."
-          }
-        }
-      }
-    },
-    "In-game language": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Langue du jeu"
           }
         }
       }
@@ -1937,6 +1947,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Installez d’abord NocturneRecomp pour configurer les réglages du jeu."
+          }
+        }
+      }
+    },
+    "Install NocturneRecomp first to configure sound settings.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installez d’abord NocturneRecomp pour configurer le son."
           }
         }
       }
@@ -2117,16 +2137,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dernière sur GitHub"
-          }
-        }
-      }
-    },
-    "Launcher Updates": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mises à jour du lanceur"
           }
         }
       }
@@ -3311,6 +3321,16 @@
         }
       }
     },
+    "Saved in nocturnerecomp.toml for %@.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistré dans nocturnerecomp.toml pour %@."
+          }
+        }
+      }
+    },
     "Saved in nocturnerecomp.toml for %@. Press F4 in-game for the full overlay including randomizer and gamepad bindings.": {
       "localizations": {
         "fr": {
@@ -3667,6 +3687,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lissé"
+          }
+        }
+      }
+    },
+    "Sound": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Son"
           }
         }
       }
@@ -4297,6 +4327,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Impossible d’enregistrer le rapport. Le disque manque peut-être d’espace."
+          }
+        }
+      }
+    },
+    "Unable to save these settings: %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d’enregistrer ces réglages : %@"
           }
         }
       }
