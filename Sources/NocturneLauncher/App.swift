@@ -174,7 +174,6 @@ final class AppModel {
 
     var latestRelease: UpdateCheck.Latest?
     var checkingGameUpdates = false
-    var showReleaseNotes = false
 
     var dataMove: (done: Int64, total: Int64)?
     var dataMoveError: String?

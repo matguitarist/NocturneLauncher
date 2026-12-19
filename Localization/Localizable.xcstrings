@@ -1221,16 +1221,6 @@
         }
       }
     },
-    "Egg of Time %@ is available": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Egg of Time %@ est disponible"
-          }
-        }
-      }
-    },
     "Egg of Time Achievements — %@": {
       "localizations": {
         "fr": {
@@ -2621,16 +2611,6 @@
         }
       }
     },
-    "NocturneRecomp %@ is available": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "NocturneRecomp %@ est disponible"
-          }
-        }
-      }
-    },
     "NocturneRecomp Releases": {
       "localizations": {
         "fr": {
@@ -3377,16 +3357,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sauvegardes — %@"
-          }
-        }
-      }
-    },
-    "Saves, settings and mods stay.": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les sauvegardes, réglages et mods sont conservés."
           }
         }
       }
@@ -4411,16 +4381,6 @@
         }
       }
     },
-    "Update": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mettre à jour"
-          }
-        }
-      }
-    },
     "Update Egg of Time": {
       "localizations": {
         "fr": {
@@ -4447,26 +4407,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mettre à jour les shaders"
-          }
-        }
-      }
-    },
-    "Update this profile to Egg of Time %@": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mettre à jour ce profil vers Egg of Time %@"
-          }
-        }
-      }
-    },
-    "Update this profile to NocturneRecomp %@": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mettre à jour ce profil vers NocturneRecomp %@"
           }
         }
       }
@@ -4567,36 +4507,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tout ce que fait Nocturne Launcher s’inscrit ici : installations, mises à jour, et chaque lancement ou arrêt du jeu."
-          }
-        }
-      }
-    },
-    "What's New": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nouveautés"
-          }
-        }
-      }
-    },
-    "What's New in Egg of Time": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nouveautés d’Egg of Time"
-          }
-        }
-      }
-    },
-    "What's New in NocturneRecomp": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nouveautés de NocturneRecomp"
           }
         }
       }
