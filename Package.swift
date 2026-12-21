@@ -15,6 +15,7 @@ let package = Package(
         .package(url: "https://github.com/matguitarist/DownloadKit", from: "0.4.0"),
         .package(url: "https://github.com/matguitarist/FileKit", from: "0.4.0"),
         .package(url: "https://github.com/matguitarist/AppTestKit", from: "0.3.1"),
+        .package(url: "https://github.com/matguitarist/PictureKit", from: "0.4.0"),
     ],
     targets: [
         .target(
@@ -24,6 +25,7 @@ let package = Package(
                 .product(name: "ProcessKit", package: "ProcessKit"),
                 .product(name: "ArchiveKit", package: "ArchiveKit"),
                 .product(name: "DownloadKit", package: "DownloadKit"),
+                .product(name: "PictureKit", package: "PictureKit"),
             ]
         ),
         .executableTarget(
