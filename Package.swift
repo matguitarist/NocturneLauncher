@@ -6,16 +6,16 @@ let package = Package(
     platforms: [.macOS(.v26)],
     dependencies: [
         // Profile names and files, save backups, upstream updates, shared by my game launchers.
-        .package(url: "https://github.com/matguitarist/LauncherKit", from: "0.9.1"),
+        .package(url: "https://github.com/matguitarist/LauncherKit", from: "0.10.0"),
         // Sparkle updates, the language picker and window behavior, shared by my Mac apps. Brings Sparkle.
-        .package(url: "https://github.com/matguitarist/AppShellKit", from: "0.4.1"),
-        .package(url: "https://github.com/matguitarist/LogKit", from: "0.7.0"),
-        .package(url: "https://github.com/matguitarist/ProcessKit", from: "0.3.0"),
-        .package(url: "https://github.com/matguitarist/ArchiveKit", from: "0.3.1"),
-        .package(url: "https://github.com/matguitarist/DownloadKit", from: "0.4.0"),
-        .package(url: "https://github.com/matguitarist/FileKit", from: "0.4.0"),
-        .package(url: "https://github.com/matguitarist/AppTestKit", from: "0.3.1"),
-        .package(url: "https://github.com/matguitarist/PictureKit", from: "0.4.0"),
+        .package(url: "https://github.com/matguitarist/AppShellKit", from: "0.5.0"),
+        .package(url: "https://github.com/matguitarist/LogKit", from: "0.8.0"),
+        .package(url: "https://github.com/matguitarist/ProcessKit", from: "0.5.0"),
+        .package(url: "https://github.com/matguitarist/ArchiveKit", from: "0.4.0"),
+        .package(url: "https://github.com/matguitarist/DownloadKit", from: "0.5.0"),
+        .package(url: "https://github.com/matguitarist/FileKit", from: "0.5.0"),
+        .package(url: "https://github.com/matguitarist/AppTestKit", from: "0.4.0"),
+        .package(url: "https://github.com/matguitarist/PictureKit", from: "0.5.0"),
     ],
     targets: [
         .target(
@@ -32,6 +32,7 @@ let package = Package(
             name: "NocturneLauncher",
             dependencies: [
                 "NocturneLauncherKit",
+                .product(name: "AppShellDesign", package: "AppShellKit"),
                 .product(name: "AppShellUpdates", package: "AppShellKit"),
                 .product(name: "LauncherKitUI", package: "LauncherKit"),
                 .product(name: "LogKitUI", package: "LogKit"),

@@ -15,6 +15,10 @@ struct NocturneLauncherApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var delegate
     @State private var model = AppModel(container: Store.makeContainer())
 
+    init() {
+        ThemeStore.configure(brand: AccentOption(id: "brand", name: "Crimson Moon", shades: .init(light: 0xFCA5A5, base: 0xBE123C, deep: 0x881337)))
+    }
+
     var body: some Scene {
         Window("Nocturne Launcher", id: "main") {
             ContentView()
