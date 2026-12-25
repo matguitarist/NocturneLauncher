@@ -103,17 +103,6 @@ struct PlayPage: View {
     }
 }
 
-struct ScrollsWhenTall: ViewModifier {
-    func body(content: Content) -> some View {
-        GeometryReader { proxy in
-            ScrollView {
-                content.frame(maxWidth: .infinity, minHeight: proxy.size.height)
-            }
-            .scrollBounceBehavior(.basedOnSize)
-        }
-    }
-}
-
 struct ProfileSummary: View {
     @Environment(AppModel.self) private var model
     let profile: Profile
@@ -186,7 +175,7 @@ struct ProfileSummary: View {
             }
         }
         .padding(Space.section)
-        .modifier(ScrollsWhenTall())
+        .scrollsWhenTall()
         .confirmationDialog("Stop the game?", isPresented: $model.confirmStop) {
             Button("Stop", role: .destructive) { model.stopGame() }
             Button("Keep Playing", role: .cancel) {}
