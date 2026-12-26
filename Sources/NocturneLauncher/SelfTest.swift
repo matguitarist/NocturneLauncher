@@ -38,6 +38,8 @@ extension SelfTest {
             } else {
                 check("save backup created", false)
             }
+
+            await checkSidebar(model: model)
         }
     }
 }
